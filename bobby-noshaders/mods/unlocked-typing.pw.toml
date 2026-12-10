@@ -1,0 +1,13 @@
+name = "Unlocked Typing"
+filename = "unlocked_typing-fabric-1.20.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Mi8k2ip4/versions/RqVw5W8c/unlocked_typing-fabric-1.20.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "0b1368235f2c770423acf4400250442e5eb1be7c720f5a2d80bdd81422f7c08f31dc8672e5f6e3faf3a3faf8efef95770efaf4e625abf1fb8fb83445c186b6af"
+
+[update]
+[update.modrinth]
+mod-id = "Mi8k2ip4"
+version = "RqVw5W8c"

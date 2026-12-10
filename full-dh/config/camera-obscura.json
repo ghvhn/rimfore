@@ -1,0 +1,10 @@
+{
+  "renderDistance": 128,
+  "showSystemMessages": false,
+  "renderAsyncMap": true,
+  "renderAsyncImage": true,
+  "cameraItem": "minecraft:spyglass",
+  "cameraConsumesItem": true,
+  "cameraConsumeItem": "minecraft:map",
+  "commandPermissionLevel": 4
+}

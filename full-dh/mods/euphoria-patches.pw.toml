@@ -1,0 +1,13 @@
+name = "Euphoria Patcher"
+filename = "EuphoriaPatcher-1.11.6-r5.10.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/4H6sumDB/versions/95ETxglB/EuphoriaPatcher-1.11.6-r5.10.1-fabric.jar"
+hash-format = "sha512"
+hash = "25f9fa443b0cce7a7aa967a01c6cdb2e34edd8789ad438f1621244fd7c1f9b6c95017b0c7aed4dd25264605d236c0d51049987d6c996f078d7b93752afbd8608"
+
+[update]
+[update.modrinth]
+mod-id = "4H6sumDB"
+version = "95ETxglB"

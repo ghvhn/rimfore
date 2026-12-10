@@ -1,0 +1,13 @@
+name = "Mythic Metals"
+filename = "mythicmetals-0.19.12+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bAWzYNRd/versions/qdgcAVPf/mythicmetals-0.19.12%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "6981d81f9462efea65b151111870cc02b38224b989721a3de714e54d88667721b5b17203a27a357b1568e58b36896bc5c6a93257742401159a25a1864d3021ed"
+
+[update]
+[update.modrinth]
+mod-id = "bAWzYNRd"
+version = "qdgcAVPf"

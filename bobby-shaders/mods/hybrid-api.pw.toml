@@ -1,0 +1,13 @@
+name = "Hybrid API"
+filename = "hapi-fabric-1.20.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yv9f5EAG/versions/dbQlPTGI/hapi-fabric-1.20.1-1.2.1.jar"
+hash-format = "sha512"
+hash = "435c5343b1dfdb26ffc31f6fe0d1aef85f01c54152156a393ba5abe768874d05a0f5b1f462ff05d40d6c5f02ab5211fea39db5193323df26ed1f343344bf4149"
+
+[update]
+[update.modrinth]
+mod-id = "yv9f5EAG"
+version = "dbQlPTGI"

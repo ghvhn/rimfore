@@ -1,0 +1,13 @@
+name = "Croptopia Delight"
+filename = "croptopiadelight-2.0.0-1.16.5-1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z2Ihxkgp/versions/pfEgbUo1/croptopiadelight-2.0.0-1.16.5-1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "77265bbd45621eff7b01fa8b1c6127c84d742e68d0ea2ded14fa73cff0a9bd30be29a361a8c697a39552c7717e35e608ddc423ce567ad69c428620e0638dc879"
+
+[update]
+[update.modrinth]
+mod-id = "z2Ihxkgp"
+version = "pfEgbUo1"

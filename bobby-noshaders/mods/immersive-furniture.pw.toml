@@ -1,0 +1,13 @@
+name = "Immersive Furniture"
+filename = "immersive_furniture-fabric-0.5.0+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SvN6UGeF/versions/7BgKPEjj/immersive_furniture-fabric-0.5.0%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "f45edd433a6e502b030e1af02731bdac2efade07634ad1d6d7e6f6c26594466707e0adc5e95745c5a9da90c72c87acce5b7ec8a856caa2b2ef57e4b625ac5d0a"
+
+[update]
+[update.modrinth]
+mod-id = "SvN6UGeF"
+version = "7BgKPEjj"

@@ -1,0 +1,26 @@
+{
+  "attributes_container_injection_scope": "LIVING_ENTITY",
+  "use_vanilla_magic_damage_type": true,
+  "base_spell_critical_chance_percentage": 5.0,
+  "base_spell_critical_damage_percentage": 50.0,
+  "status_effect_raw_id_starts_at": 730,
+  "spell_power_effect": {
+    "uuid": "e8222db4-6c3c-4bbe-bacb-6e8d07e96e8b",
+    "bonus_per_stack": 0.1
+  },
+  "secondary_effects": {
+    "haste": {
+      "uuid": "e8222db4-6c3c-4bbe-bacb-6e8d07e96e8b",
+      "bonus_per_stack": 0.05
+    },
+    "critical_chance": {
+      "uuid": "e8222db4-6c3c-4bbe-bacb-6e8d07e96e8b",
+      "bonus_per_stack": 0.05
+    },
+    "critical_damage": {
+      "uuid": "e8222db4-6c3c-4bbe-bacb-6e8d07e96e8b",
+      "bonus_per_stack": 0.1
+    }
+  },
+  "resistance_reduction_cap": 0.75
+}

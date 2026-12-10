@@ -1,0 +1,1739 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/MythicMountsConfig.json"
+hash = "d8b43bedf628b69e035bc340e4936bca48cd3c0bd5d02ebf3cc9595ff32981ba"
+
+[[files]]
+file = "config/Revelationary.json"
+hash = "195f6aff5ef15fc5a649f2f0382e6f1c95e5cf1e8a34df02e648b895b717d2d2"
+
+[[files]]
+file = "config/Spectrum.json5"
+hash = "1f315f99b476f9f161a41d4a6cdceea20703a9328f406f133805235c4efc154a"
+
+[[files]]
+file = "config/accessories.json5"
+hash = "d459b76d2a92b8770584a407f8bfc6570cc17923e95c32e23d083fe14505e60d"
+
+[[files]]
+file = "config/adventurez.json5"
+hash = "0e293a707eed2a7add3b0922402fe9813c8ea52d0b911919b7e3df7a47332b92"
+
+[[files]]
+file = "config/ae2/client.json"
+hash = "0ae6215f279cca53a75c453106aac7a69059c64c2950342254a1713a98e8cb8d"
+
+[[files]]
+file = "config/ae2/common.json"
+hash = "02c2ece68ff443e74d9ccae1a9bb449056fb3dafcb4291e29f7fc3994be04cc6"
+
+[[files]]
+file = "config/aether-client.toml"
+hash = "7e28d1dc547357b2ef1e6abfff699b309bd12efe29b2571d22b8b87a04ee71d8"
+
+[[files]]
+file = "config/aether-common.toml"
+hash = "9a75f8ada8e8352ab8a581cf7b5065dfa8b54feed2a58bc1cf6da9e0187eb2b4"
+
+[[files]]
+file = "config/aether/aether_customizations.txt"
+hash = "113f7dfc56b7b2efdc782e45356c87c47174bb76dc34dcef24ca2ec32c7908e1"
+
+[[files]]
+file = "config/aether/sun_altar_whitelist.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "config/anvil_fix.json5"
+hash = "06fc5aed1e91c8ff2c35f50cbee337379903d66f0a263527c0b5559658ff6e89"
+
+[[files]]
+file = "config/appleskin.json5"
+hash = "ae87f2d1b38dfd4b1e0767dfeb539261deaaf4fd2eb73692afcbaac7147855b9"
+
+[[files]]
+file = "config/archers/items_v2.json"
+hash = "e854a83b6204b482d5447af0a4e4214d7948079e1ac51dfa6b3fb243a3b321d8"
+
+[[files]]
+file = "config/archers/tweaks.json"
+hash = "93a5db3e06f9b65711fb67b05570b8de20dcb33005ef80da529423362552a0eb"
+
+[[files]]
+file = "config/archers/villages.json"
+hash = "3ff4111bc53c4ff5508e763257f98d82afb8aad06ccb10e243eae3b9b9587437"
+
+[[files]]
+file = "config/artifacts/client.json5"
+hash = "0c7266a6d9718bac60930b94cf137e3ee72c18fe61749fc9d8dcee216eb87518"
+
+[[files]]
+file = "config/artifacts/common.json5"
+hash = "736bec8c910558091bb749ac7adb013822a253a02f1f70637eb193952768d2b1"
+
+[[files]]
+file = "config/bakery.json"
+hash = "3f8e403a20ef9ceffa2651d516220c9e5ab372ad221f471efbd2fbe200489971"
+
+[[files]]
+file = "config/bettercombat/client.json5"
+hash = "8b11818b19f97decfcb119cce4038bfe28e83fbf3d2173a5472df678fce1a842"
+
+[[files]]
+file = "config/bettercombat/fallback_compatibility.json"
+hash = "754feb4474a3f4d9fe6bd08f38c248fd5a796ed51f38d7d5704680250f3a34ca"
+
+[[files]]
+file = "config/bettercombat/server.json5"
+hash = "cdf806c0ace89872a439f44f383132ed75003ae3445d55faa02a5f5b29aad4ef"
+
+[[files]]
+file = "config/bewitchment.json"
+hash = "0a21871155d1d3f06c21aa29c6c9af515d276d4f24f8f2115f58127b02423854"
+
+[[files]]
+file = "config/biolith/general.json"
+hash = "f32b4edac918ac942931bafd83dc2afd802662459899fe022984393337cf9617"
+
+[[files]]
+file = "config/bloomingnature.json"
+hash = "c9f395e0ff97c38c12121e23d0c55565b8498aa82c4872d37f121c653daab5b2"
+
+[[files]]
+file = "config/bobby.conf"
+hash = "b53c14bbef682afb9ad89d42e06c06f093d63923661bb685f6686011f71bbb53"
+
+[[files]]
+file = "config/botania-client.json5"
+hash = "68f84f34121ef2ad7c19373fc90de3dd717c2a90002ec8165787d1af6e70ebd5"
+
+[[files]]
+file = "config/botania-common.json5"
+hash = "34e9ccc5d052f8791f8feb8af97fe578c1c1435e7426accd87a75a687cfba544"
+
+[[files]]
+file = "config/c2me.toml"
+hash = "203abedb78bddb9d3a0df704d64e79b36f95787a00ba0a58c5e7531322adf761"
+
+[[files]]
+file = "config/camera-obscura.json"
+hash = "4f818e589292ce28d1f03b4d48bc301e2989b1eac388d8160a2c7111b83dd91b"
+
+[[files]]
+file = "config/cardinal-components-api.properties"
+hash = "f7e7f346e0724cf9cfb77f44dec2e7d202ea2507729ec7b95ee6a8f089c82982"
+
+[[files]]
+file = "config/colorwheel.json"
+hash = "2d3c88c9cd6d643c0b87d981ad53fd0aace883cf38771f23e320fb01fd0d91ec"
+
+[[files]]
+file = "config/combatroll/client.json5"
+hash = "e9714f119c3862a898e53eab1a4ba6220a2194a5bdf0aea86623042d6cbf57e3"
+
+[[files]]
+file = "config/combatroll/enchantments.json"
+hash = "b807ca9ebe5ca5e45c8367b08cb97a08aa73181b66da4ab7c9f92e02200ca01e"
+
+[[files]]
+file = "config/combatroll/hud_config.json"
+hash = "174f9be686eeb112482c3b5f2cc58d1f6060357cf75f1abd730c5f80f3ae9e84"
+
+[[files]]
+file = "config/combatroll/server.json5"
+hash = "6c3ec2b2926b78c73dddf0cfedaf483efb7c3fe8a093f557e560ab280a0683f4"
+
+[[files]]
+file = "config/comforts-server.toml"
+hash = "f6df47d3f1002fde8d9e59c8068acbc39e976b3392e8fd528dc9b38b2856c5a0"
+
+[[files]]
+file = "config/create-client.toml"
+hash = "c610bb81ec307b1c1be2c0b7ef501ae0f9c8b531b5466ef9d9e74e6b473073ed"
+
+[[files]]
+file = "config/create-common.toml"
+hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
+
+[[files]]
+file = "config/create-server.toml"
+hash = "b5ba2aa1769b7982843666362d304c786b996cf05037d89b26c22c156265e569"
+
+[[files]]
+file = "config/create_power_loader-server.toml"
+hash = "db239ae3675ec47b3f7e75bc729a35d5b6e3b5a26e6e744231e1553e659233cf"
+
+[[files]]
+file = "config/createaddition-common.toml"
+hash = "0ca90120668c840c9ad91a1a42af72f3486e17593a417c005446cc5af81c3397"
+
+[[files]]
+file = "config/creeperoverhaul.jsonc"
+hash = "9d870b28f9a1479f952f258f7f01aebceb17fdc78c23014469c8ac055fad9bbb"
+
+[[files]]
+file = "config/croptopia/croptopia_v3.conf"
+hash = "d0f5472f5b2f124a8d716dbb3c3e09c6ce14400cf528dd6ceb035e85cf5061c1"
+
+[[files]]
+file = "config/cumulus_menus-client.toml"
+hash = "c613ba75fc636f4c79a99e312086902201d8b87e38b0275ed439279795f4fdbb"
+
+[[files]]
+file = "config/death_knights/client.json5"
+hash = "e3eeff87e381d5a08c188b4d27638ffa2e8dd78bf1128200e013c26f7dfaeabb"
+
+[[files]]
+file = "config/death_knights/enchants/decaying.json5"
+hash = "00b1cf10c453f0a493e01a8fd58b58636693caad416608fef0f011ba3b4a3c4a"
+
+[[files]]
+file = "config/death_knights/items/armor_sets.json"
+hash = "9735434a452e5dc2c37cfa296c951e3a6e660369a7f7dbcf7273b21fd2991489"
+
+[[files]]
+file = "config/death_knights/items/jewelry.json"
+hash = "f3b8ee33e543f0ae41f92182e8f5770726fc05870c345ff5dc5cc45db55ba4f8"
+
+[[files]]
+file = "config/death_knights/loot/jewelry_v2.json5"
+hash = "8c5e61292d01a4957d975d64906357c1316fba83d560380889839416a47c0ca1"
+
+[[files]]
+file = "config/death_knights/spells/blood/blood_boil.json5"
+hash = "84450a9861dbeefa889f43fa1950de1ae3c063199367c805caa4a9773f78e0fc"
+
+[[files]]
+file = "config/death_knights/spells/blood/death_strike.json5"
+hash = "3974b05ff54215ba8d1ce42243630e6654ac2bf1e02117917453aaffd0351b6c"
+
+[[files]]
+file = "config/death_knights/spells/blood/marrowrend.json5"
+hash = "a53dbb1d63e66bcca8bfbbe900a6a211f5435475bbb57e7b5b00278d0ee3f26f"
+
+[[files]]
+file = "config/death_knights/spells/blood/passive/blood_thirst.json5"
+hash = "0c4b6c1dfec3c0e421ec4f5f3986a55ed2bd79ad3646726d261b333d8fb23421"
+
+[[files]]
+file = "config/death_knights/spells/frost/breath_of_agony.json5"
+hash = "890cedd836a349502fda9de8f76633cdb4579d390f634616dd60f4ccda516df3"
+
+[[files]]
+file = "config/death_knights/spells/frost/obliterate.json5"
+hash = "bf85c55b098e90f0f8d944a5cdc1e416ffe0f031327093fe827428d7dd459d0a"
+
+[[files]]
+file = "config/death_knights/spells/frost/remorseless_winter.json5"
+hash = "f86a31e88cc264bb37238a0faa7159bd9d431094bdf2b92ffaa888e99289d160"
+
+[[files]]
+file = "config/death_knights/spells/unholy/death_coil.json5"
+hash = "9c3335e862ad504b4d7895b38f003b239675eccef591ca168f94c9430279323a"
+
+[[files]]
+file = "config/death_knights/spells/unholy/death_grip.json5"
+hash = "c6fd89523c519f311c62a96263d5bd7d316d76cb546d886504b7450405150ed8"
+
+[[files]]
+file = "config/death_knights/spells/unholy/plagues.json5"
+hash = "c585a13f47d0eaee0db56821969999be4ed006870ef18208797bea858f0ee51d"
+
+[[files]]
+file = "config/effortless-client.toml"
+hash = "f4610ad6b09dc5b0e88f41cdcabfc6e520dbe91498aebf9fb79c6e8e68c5f30b"
+
+[[files]]
+file = "config/effortless.toml"
+hash = "dc9dd30803eda73adc8a1407c2a6cfd2ca17a615b90148e069601891b857b64a"
+
+[[files]]
+file = "config/emi.css"
+hash = "6a7cae69cc98717d699fcca45a62a9a6d327b922cf51f2ce44da2025076362eb"
+
+[[files]]
+file = "config/emi_loot_config.toml"
+hash = "1ceb2f5ec67f2ebbc6919602e6c52002cf0046aec0f0fc8069e092ce042fff94"
+
+[[files]]
+file = "config/emitrades.json5"
+hash = "1ed0ed3da45ed6bc11cdb624218f76f8e52b63818703b25e717bbbec615e6e92"
+
+[[files]]
+file = "config/enchdesc.json"
+hash = "69e1df6089b71c3c2fe2c7cf6760937094fd22434111f527229a9fcea3f90bc5"
+
+[[files]]
+file = "config/endermanoverhaul-client.jsonc"
+hash = "5d9315a8ce308b193ca880f5a782879c0f117861b08ccb38baed6d049e29b26a"
+
+[[files]]
+file = "config/endermanoverhaul.jsonc"
+hash = "9502aced0fb4379a4a5e72c484fb155ffcdf80aff96f8f88ed4a0111b42d9003"
+
+[[files]]
+file = "config/fabric/indigo-renderer.properties"
+hash = "ce03783b43ed6d92b7546de077d7404ae2c8b893db0e15bbf5c886592f8056ce"
+
+[[files]]
+file = "config/fabwork.json"
+hash = "f98d20d13cd5aa337e9f163c152785818bb6ad248a285aa996fd80208e5d6c29"
+
+[[files]]
+file = "config/farm_and_charm.json"
+hash = "6e1e9104a603088cd97fe92dce2a5197f4b020b32ca9164fcbd50c56568cdfd2"
+
+[[files]]
+file = "config/farmersdelight-client.toml"
+hash = "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e"
+
+[[files]]
+file = "config/farmersdelight-common.toml"
+hash = "f5e34687d1bf983cb70b5006111c2160771a091ee9a7bd27cb44b453ef55c2e8"
+
+[[files]]
+file = "config/ferritecore.mixin.properties"
+hash = "a2091a291309db8920c8a80e913ed31c24c29687d8cd25ac18076ad85a90ddb8"
+
+[[files]]
+file = "config/flywheel.json"
+hash = "8d5385ce9f9af3458c877db2ee7bf73230202c24870dece6b7e97e344fb8dfc1"
+
+[[files]]
+file = "config/forcemaster_rpg/effects_v4.json"
+hash = "fe8af093438fa3da4b1d819385b9e686bad3717d3cb63dd751c020b79bb6ed7e"
+
+[[files]]
+file = "config/forcemaster_rpg/items_v8.json"
+hash = "9156766e4f88e301dec5c2f51a9798fa9356ddc3b71c0c0947e45c69ca758a24"
+
+[[files]]
+file = "config/forcemaster_rpg/tweaks.json"
+hash = "5df2223a7fb582bec30d6d7685d240427456448740c4c8ddd662ea88b37c4271"
+
+[[files]]
+file = "config/forgeconfigapiport.toml"
+hash = "300b866a6251887cbd30b18438e123b2fa524315edbf8e2996a01acb4ecac91e"
+
+[[files]]
+file = "config/fzzy_config/keybinds.toml"
+hash = "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f"
+
+[[files]]
+file = "config/grapplemod.json"
+hash = "1004b07859564aee67a0a358e5603b68016c8a2723f432066061dcdba6aeeec7"
+
+[[files]]
+file = "config/graveyard/graveyard.json5"
+hash = "23062b3dc5914a9dc14c94dd36204600cb7c60ed9e885e4f0566c75b20947b82"
+
+[[files]]
+file = "config/graveyard/graveyard.json5.bak"
+hash = "3f8fbfbe593ac2f71c40a2feb19efeafcf1ccfee2a9709c875318d65dcbf87f1"
+
+[[files]]
+file = "config/graveyard/the-graveyard-3.0-config.json5"
+hash = "d3c4b80ecc098946480ef5186657c671520a2d0592d30ad4b49a4ec2ae40aada"
+
+[[files]]
+file = "config/grindenchantments.json"
+hash = "dd3c0c67661ede3f2c1692db21c7fe89990714eaa00e7f7e746ae3a2ffa46050"
+
+[[files]]
+file = "config/herbalbrews.json"
+hash = "bf1b1c14518b2b51868fd479749dc33658cb6921c70b68fe2c1f00c4e13503e5"
+
+[[files]]
+file = "config/hexal/client.json5"
+hash = "9d071e8829e0f8703f0fb63cba40668a862b008af16b31b9019ed9e1a4d3b287"
+
+[[files]]
+file = "config/hexal/common.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "config/hexal/server.json5"
+hash = "b20af5b14c08d51fe0457dcd9b25947e50ff5b59c77cec622f195d9c421ef267"
+
+[[files]]
+file = "config/hexcasting/client.json"
+hash = "55509c9e973e5e9170c14fe97f724caad3e1ed1bf83c45ea0a81077f0dde6210"
+
+[[files]]
+file = "config/hexcasting/common.json"
+hash = "c0e37aeda3a508f8b87dddc1a39769627216978974e35287e6f88f40c0909582"
+
+[[files]]
+file = "config/hexcasting/server.json"
+hash = "0c34e963317bb5efc536c535e726cee231ac1d647d4574cc26f8c5ff04f6c65c"
+
+[[files]]
+file = "config/hierophantics/client.toml"
+hash = "cee7fd12d9e5cc91757365cb150cd87308b7207b03d6aac848b59fca5fa4b08c"
+
+[[files]]
+file = "config/hierophantics/server.toml"
+hash = "b5a3cdc7d28fad8d0ac104e4e160056d20c226f69fed9a6643a59d988b31dfbf"
+
+[[files]]
+file = "config/hybrid_aquatic.json"
+hash = "dc1244ec2840ba8c5761cd4a3fa16317c85528fb03516e3b9f89ee912c639b47"
+
+[[files]]
+file = "config/immediatelyfast.json"
+hash = "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa"
+
+[[files]]
+file = "config/immersive_furniture.json"
+hash = "1d31c4046f7cc37f66cf08c2760fe923ffc7b16001e747b521bd518e5add42fc"
+
+[[files]]
+file = "config/immersive_portals.json"
+hash = "85754a8760ba954846927578d253814a3be5ee733ba10595c213cecf0948c07d"
+
+[[files]]
+file = "config/indium-renderer.properties"
+hash = "060da62279d8ea1c72a0a4ec6a1173102f03205743ec61cd0cc4a32daa1fd278"
+
+[[files]]
+file = "config/inline/client-config.toml"
+hash = "270478924d8bc8bfb4aa2e6a2036682fc4b3e66caafd46da821ca812d84afa88"
+
+[[files]]
+file = "config/jade/hide-blocks.json"
+hash = "247df2699ebb5a0d4c9585aeeb267ef9388cd5bee2b13ca340f35124a135b35b"
+
+[[files]]
+file = "config/jade/hide-entities.json"
+hash = "22b4560c3dc05da35a70bb6611da0ce04cff295ab8c663afd58e725c396a24b3"
+
+[[files]]
+file = "config/jade/jade.json"
+hash = "4624fc2e033829004e59a6269ccc409529d653d7cfa902e8cb3dc570daba14a2"
+
+[[files]]
+file = "config/jade/plugins.json"
+hash = "2b7882c5ed4c48f2b45b91e19214f0eb1ddd460e959c9daebba1fa230f68b8a8"
+
+[[files]]
+file = "config/jade/sort-order.json"
+hash = "7247fefcfae2cf85959395518c40107a4f3a151a3847acee53f8f5c054ac1e44"
+
+[[files]]
+file = "config/jade/usernamecache.json"
+hash = "8c67e35725b9d946f64a5c62f8a21bc672de484a921977e2d8f2eecc3fd42f2d"
+
+[[files]]
+file = "config/libgui.json5"
+hash = "6814fc05aa8d6664712b056cfd6cb51cb4bafeabe3f274b9cf5e19e27eff406d"
+
+[[files]]
+file = "config/lithium.properties"
+hash = "76765e8e5ff8e927d80beb0739aababcf36e7babfd94262f2afece256cc5cd2e"
+
+[[files]]
+file = "config/lithostitched.json"
+hash = "d8a63933ec4757186a594debea59dd35724a0a895fe601b324f96217c28312df"
+
+[[files]]
+file = "config/magna.json"
+hash = "6749b1d63e487d30f5ef70f945edbd36643353bf5c38081443593d8e702d66ed"
+
+[[files]]
+file = "config/majruszlibrary.json"
+hash = "cb33d48e8c3d60d977d6957a29baad2b219b447cdf2c7bcb3f9cb93961df4c50"
+
+[[files]]
+file = "config/majruszsenchantments.json"
+hash = "156be9d53f7f4943b3ab7bc960930054431ff638f23b9eed0a556b0046641c91"
+
+[[files]]
+file = "config/mantle-client.toml"
+hash = "f3ad3fb2b22b6406bb3a3f242f1b2a6811d29ef57bc7519c45ae4905309b56e9"
+
+[[files]]
+file = "config/midnightlib.json"
+hash = "9bcdd9f5ae6c9fecc3a0dfee7507bf17c56702f14e40db9cdde90148f1d3b387"
+
+[[files]]
+file = "config/modern_industrialization.toml"
+hash = "0ed939cf9fd3fdc0803bda963fb38e7f6b71d51e4e9edd54752f6f83caf3956f"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "94eaec2a459f27b9e5726bd83c70584476b26705a1c0479dcd6eddaa46f1962e"
+
+[[files]]
+file = "config/modonomicon.json5"
+hash = "87fd65de24393d78939110ea4506e10ab028f81e3d2db6c73101a3669b7ad543"
+
+[[files]]
+file = "config/monolib-common.toml"
+hash = "5a58c0738ade573d483fd27a0452593118b0bfe8e445d69fbc2c18e90532159b"
+
+[[files]]
+file = "config/moonlight-client.json"
+hash = "c40386376fc147c5ac73a3f8a125c2561f410bd7c6e13b8a61d99dc0e69d6176"
+
+[[files]]
+file = "config/moonlight-common.json"
+hash = "2a747181a8b9a1a1201bbd85611e76e0794b178351c5bb711b7f1e3856cff05e"
+
+[[files]]
+file = "config/more_rpg_classes/effects_v1.json"
+hash = "0826efe1ae8135389e009a7a991e0f9205607dc394f78c79373a9ac35ecadb41"
+
+[[files]]
+file = "config/more_rpg_classes/enchantments.json"
+hash = "ac4e7eef8cca63611de3943a00680e37e004874ef219a4938f53f6cd48e02d4f"
+
+[[files]]
+file = "config/more_rpg_classes/tweaks_v1.json"
+hash = "f3999d79f5cd863de334194e0b24a1235cb88728b1e37a81a58d6f9d7e8ef10e"
+
+[[files]]
+file = "config/moreiotas/client.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "config/moreiotas/common.json5"
+hash = "257c1be96ae69f4b01c2c69bdb6d78605f59175819fb007d0bf245bf48444c4a"
+
+[[files]]
+file = "config/moreiotas/server.json5"
+hash = "1cefc859dd28bc19e98c6485a9a88d2f79a6553e3d59eeedae29c20ecc54fdfa"
+
+[[files]]
+file = "config/mutantmonsters-common.toml"
+hash = "bc41aafe93b02bac7cb81f470354853b550a4e74c00cf472e2eb09896e936409"
+
+[[files]]
+file = "config/mutantmonsters-server.toml"
+hash = "e0d323fd61a6f93228bf115c878195aa497f6705c2a7c58adce434281b804ff9"
+
+[[files]]
+file = "config/mythicmetals-config.json5"
+hash = "430d7bca5bb348e4582204186e2d23b1b215f3e96b3b6287f2e2f50db0b534fc"
+
+[[files]]
+file = "config/naturalist-client.properties"
+hash = "a7d6c1919ada5fbd9dd50348e0b03ca51da775ad7e5acd41ab4c9c0c09794bc1"
+
+[[files]]
+file = "config/naturalist-server.properties"
+hash = "4eb1df46e63b5614447665c93acb3c539a19055a7d9f2bb9ee26ae338dbd45fa"
+
+[[files]]
+file = "config/naturalist.json"
+hash = "24e5ae46ed559982b771d246709d855caeeb55e837df1bf131e91fd5b6f3a42f"
+
+[[files]]
+file = "config/necronomicon.json5"
+hash = "f97fc5ae7dd7d312e86ecddf2e4491fee3e3a16b7a26cbb3aa078fdd3255c4df"
+
+[[files]]
+file = "config/noindium.json"
+hash = "0ec99e2aebcefedcf1d5681b6d9cd83d5ed6af32cb8004db0d0699c47beb1164"
+
+[[files]]
+file = "config/observable.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "config/packetfixer.properties"
+hash = "019037e77369a9cc99ff334df0f3b0992806e784714ed4d9718bd7602d549d7f"
+
+[[files]]
+file = "config/pal.properties"
+hash = "7819bebe32a2c2311e21b56d4ddd6493e1151d0a3f7a8eb00fef1d1f2cd02844"
+
+[[files]]
+file = "config/paladins/items_v5.json"
+hash = "aa33276a8ca001fcc909ec391612e9c2e7587920d29245f378f4c4bf8d4ab24c"
+
+[[files]]
+file = "config/paladins/shields.json"
+hash = "090dfa083da5d9cdc340c45695791a3feec716c2aab86f1d33effd34eef3c047"
+
+[[files]]
+file = "config/paladins/tweaks.json"
+hash = "f000fb79ee42fbe168c39d14436debf8759067cdcabe9cdc40e51475c840a02c"
+
+[[files]]
+file = "config/paladins/villages.json"
+hash = "1f055f8cdc62d4035fecc05af7a1b6398ff0f9efdacc4422c4e58d8ec0a253bb"
+
+[[files]]
+file = "config/patchouli.json5"
+hash = "f025fe9200c89f808a4459ce10b332a2f763c3d6d9622de61b10278e54161117"
+
+[[files]]
+file = "config/paucal.json5"
+hash = "fd8dbcd3db695f130b78e5eb763e33669c2b7215edb9d95f55429307cc7b8905"
+
+[[files]]
+file = "config/pehkui/config.json"
+hash = "03566f5b722d000ee785cccf8a55651c75c7bc00fea16d2538899578188ebb32"
+
+[[files]]
+file = "config/pfm.json"
+hash = "3c57e133d0971c05f45b1651ac1c4f69af30772194c15965859d34cec664cd5a"
+
+[[files]]
+file = "config/platform-client.toml"
+hash = "8d96ca2d082a09fc84892d6c5e7486246657a41db585ba99e31430238479e0c1"
+
+[[files]]
+file = "config/polymer/client.json"
+hash = "3825827c0ee37a298343a1975e66daeb0291d541124526d254bb4a544824daa2"
+
+[[files]]
+file = "config/polymer/common.json"
+hash = "310dee45deffb1f13169492bf25cee00503e91403daa8cffa653939feb76cc03"
+
+[[files]]
+file = "config/polymer/resource-pack.json"
+hash = "3f7d72ba47fc2dded9abac4df53416d7548fb7b2383b4310f7e63d571bac1bb4"
+
+[[files]]
+file = "config/polymer/server.json"
+hash = "7c9836cd8ee74f2a3e91a5d9fe2ab95716bfb6713fbde3f60ee5248c84fc3c26"
+
+[[files]]
+file = "config/polymorph-integrations.toml"
+hash = "f3d96811394c9360cc3a4cc671e3ad15625e99701cdbfdae7dbc9d2fbfd5d428"
+
+[[files]]
+file = "config/ponder-client.toml"
+hash = "d28ba1c85ad38422155ce4aaddc9d29d9a666173f5eecfef870a866d0cac5ec2"
+
+[[files]]
+file = "config/psychedelicraft.json"
+hash = "0fcad0d888a9be7b523a8f2f8eb6ee78dfeb60364bdecd528d0735a09b9f0402"
+
+[[files]]
+file = "config/psychedelicraft_client.json"
+hash = "a4964aa95297158dcb8a2f935b3f6ed0f3b4ab4b22229fc7d4179fca844e0eb4"
+
+[[files]]
+file = "config/railways-client.toml"
+hash = "c3565639c06c8d79db45f045778640334cd23de588f4772796777c80fd9967c4"
+
+[[files]]
+file = "config/railways-common.toml"
+hash = "cb0af90a705f48886a1c4ec970dfeb70e91d6961f561b5f1d5a31f5e0cc1edd5"
+
+[[files]]
+file = "config/railways-server.toml"
+hash = "f7c6183dd8346faa878de660d9a9ced78e314653aa112e70de9b55e8db191928"
+
+[[files]]
+file = "config/refurbished_furniture.client.toml"
+hash = "a44d8087f9072eacf7feba0261b81a2095cbe547a97c65d253c8d263f88de716"
+
+[[files]]
+file = "config/refurbished_furniture.server.toml"
+hash = "f309d80c23b3d542f8b129127f2da3cee6c893a48a580b8b825c49987bf05658"
+
+[[files]]
+file = "config/resourceful-config-web.json"
+hash = "474395437cedc5043ed11d652471185afdbe2d9144b6f2261c551a9f932de92a"
+
+[[files]]
+file = "config/ribbits-fabric-1_20_1.toml"
+hash = "0471379b8c6f11b6d0f32d894f48fbc8a6a7ddd783128ae3ac03dfe65d3b752c"
+
+[[files]]
+file = "config/ribbits-options.json"
+hash = "671ee75b5333f98d3a9b92fcfcc79c7df7a6b4c0e5cda025a7b449ab79562b2b"
+
+[[files]]
+file = "config/rogues/items_v2.json"
+hash = "42cea9f640221faa5adfcd56175ea0a4e52edb585407d29e577e2bd197be151f"
+
+[[files]]
+file = "config/rogues/tweaks.json"
+hash = "59948decbed04677319d3dbb9db1e7affb3255e68b2719914bbddccb4c66df2d"
+
+[[files]]
+file = "config/rogues/villages.json"
+hash = "df238509966b714649d6c7166fa102ea68863d265e6762bafa89577943842dc6"
+
+[[files]]
+file = "config/rottencreatures-common-1.toml.bak"
+hash = "df3435fff28b5b7deb2329d2de56b369235b22798c00905cf0a24cdc367c61bf"
+
+[[files]]
+file = "config/rottencreatures-common.toml"
+hash = "df3435fff28b5b7deb2329d2de56b369235b22798c00905cf0a24cdc367c61bf"
+
+[[files]]
+file = "config/roughlyenoughitems/collapsible.json5"
+hash = "a59667baa54738c1b294393a9b3652bcf7d392cdb8cba1c08a8006885b18e919"
+
+[[files]]
+file = "config/roughlyenoughitems/config.json5"
+hash = "2ba6ca61dcc6e9df7fc827cecc6b85b3422a25de2ddc2ae04d5276790171cb2e"
+
+[[files]]
+file = "config/roughlyenoughitems/favorites.json5"
+hash = "589c13e9ebbb9ae1b868d73be8c4e30323dcb03efacf59d75b9d614f1b069b47"
+
+[[files]]
+file = "config/roughlyenoughitems/hints.json"
+hash = "17e72fd42ad520ce77ec2bff37ba027cb2f52bbb1d5e64cbf2d209af7774b42f"
+
+[[files]]
+file = "config/roughlyenoughitems/pinyin.properties"
+hash = "3def206a4a6e8e2e5dd81b39a9a0acee6de487bcbd514af6da1ae9c0547fb8e9"
+
+[[files]]
+file = "config/roughlyenoughitems/pinyin_double.properties"
+hash = "c5762091678077e74ef5ca3d9bdb672ce3b828c78d54a2428612e97475afbc9a"
+
+[[files]]
+file = "config/rpg_series/loot_v2.json"
+hash = "60577cf7d8c68f47fa223d6f60aa03553ab3a89e603fe504d09168fb2275139c"
+
+[[files]]
+file = "config/rpg_series/tag_cache.json"
+hash = "a2345259fc8a7c918870c4c1cd3e09d7bf4551142e8eac16aa92148a0a6db0bb"
+
+[[files]]
+file = "config/simplyswords/compatibility.toml"
+hash = "e7a5c5756ccadd5d968049a8820c83dce700d7d478a843385688d38d135a9217"
+
+[[files]]
+file = "config/simplyswords/gem_powers.toml"
+hash = "4f911868905452dc01a779d424fe298c583cc31ae57b0c76157c806f70c38727"
+
+[[files]]
+file = "config/simplyswords/general.toml"
+hash = "0452c273bf163f178c6b03663070a9d732a63e3fecbb28b3fd4fb45dd3c6eafa"
+
+[[files]]
+file = "config/simplyswords/gui.toml"
+hash = "d34c7814baa027aa67fde721f3a437bcb6b3e9a89f0245970fd1489525ef5620"
+
+[[files]]
+file = "config/simplyswords/loot.toml"
+hash = "d4a49a7f776392a6643171d6b440c0afb897b285ba88c44aa8386b2aa2c9d55a"
+
+[[files]]
+file = "config/simplyswords/status_effects.toml"
+hash = "978429e6e9aa6852c38d67cc221d7d71d8502b92df3a5803ff8c3b6966c890ce"
+
+[[files]]
+file = "config/simplyswords/unique_effects.toml"
+hash = "7bc78411abd8406bf6ffd41b4e93adb2b4d2922e71e6c99357b8d0ef666e6792"
+
+[[files]]
+file = "config/simplyswords/weapon_attributes.toml"
+hash = "7880be9f01875cd9e99c653c5afb1c41d98a9e649657f08bd47e702895fe133b"
+
+[[files]]
+file = "config/simplyswords_extra/backupconfig.json"
+hash = "ec1a9e835b75774dcaf2975096e2ae38ad27c6a93b0606c4b0a2dc93b1a7fc38"
+
+[[files]]
+file = "config/simplyswords_extra/loot_config.json5"
+hash = "7d3b5b582c6b33ed37f038f536bb005fd89a6d0c78349b75bc9547d0ba06829f"
+
+[[files]]
+file = "config/simplyswords_main/gem_effects.json5"
+hash = "3e953737dcb4ed50db8605db74df14983300f79f38b6f954ec0a0686ba2d82ea"
+
+[[files]]
+file = "config/simplyswords_main/general.json5"
+hash = "e0c4e649ecd0932e5e66534cd6eb34beb3c3954ca6f985646879cd7775c24718"
+
+[[files]]
+file = "config/simplyswords_main/loot.json5"
+hash = "6dd8d790a6301b06d3dfa54c550f9a9c912034e3e4674084d95cbae5adcccb48"
+
+[[files]]
+file = "config/simplyswords_main/runic_effects.json5"
+hash = "07e0a8995b5e2d948a20910b9e3fed8d88733f677d384a5ea78589a9d9981f82"
+
+[[files]]
+file = "config/simplyswords_main/status_effects.json5"
+hash = "4fa38ac43a2d8f996f7800c9d61235c3800bfd3cae7f6ba2d76093665bec8fb2"
+
+[[files]]
+file = "config/simplyswords_main/unique_effects.json5"
+hash = "f939b3c7e04ac677da5a6f83ef56d52ddaeb869cd98d7ff2dccfa3ef83ef63d8"
+
+[[files]]
+file = "config/simplyswords_main/weapon_attributes.json5"
+hash = "6f794ab26ccec8d189c3e15374cb1ad965acaff5f3dcf0402387218ee02638cb"
+
+[[files]]
+file = "config/simplytooltips/config.toml"
+hash = "3e5b250f6fa5e4ffb246fd04e6dcffde1cbf4da77d424e9d88e115444427cb09"
+
+[[files]]
+file = "config/sliceanddice-client.toml"
+hash = "3a5b0f383352483c0afb34cad7800ab7757b70d0028e6edbdb4c67b1762b829d"
+
+[[files]]
+file = "config/sliceanddice-common.toml"
+hash = "a15936c3322fb72c7affe1f1a4253d21fd4c6bca55cfaf2d40a02fa63e6bdf3a"
+
+[[files]]
+file = "config/sodium-fingerprint.json"
+hash = "019ac486f8370783ac9fa5975fd2a37811001f4b398584c1e5dd0bc7e5584108"
+
+[[files]]
+file = "config/sodium-mixins.properties"
+hash = "8939df3a10627cf3b9a3cc0e2824337923e9a26d11e60f5a1f7c0cfbd171a574"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "d205c75a1fbb5de4e1b7252d832f01216445c6b22cb2f2a5e5f700131238f5dd"
+
+[[files]]
+file = "config/spark/activity.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "config/spark/config.json"
+hash = "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42"
+
+[[files]]
+file = "config/spell_engine/client.json5"
+hash = "3203ea4f6833103e5e7c50727c5521b6853d2c0814335eda3476b9e2b1213e0e"
+
+[[files]]
+file = "config/spell_engine/enchantments.json"
+hash = "504170b7a22b5f6a18d1ae510b66386f0af3a9fe24ea98af2175ad9cf2b5ba8e"
+
+[[files]]
+file = "config/spell_engine/hud_config.json"
+hash = "0b5bdb344e4a4f804a7ff5a7d2ebad5d59f98ddd2aa4d5bc810cfc8feceb473b"
+
+[[files]]
+file = "config/spell_engine/server.json5"
+hash = "74b725d6ca4f0b3b5309a175374242331dedfca7976bbf686b002f72567d2aeb"
+
+[[files]]
+file = "config/spell_power/attributes.json"
+hash = "73047138f274188a61a1bd4ef444f8af12dfe640bfbd6f92359d0340625fcbdc"
+
+[[files]]
+file = "config/spell_power/enchantments.json"
+hash = "70a86e07d3a2038d202e8a64b060cf38385430aa029afd56fa5e833872cf19b7"
+
+[[files]]
+file = "config/supplementaries-client.json"
+hash = "14f61e667405180b35217200c1ab9f0ffe6038bfdbd63b7182384a53094c974f"
+
+[[files]]
+file = "config/supplementaries-common.json"
+hash = "09a71db2beec30d6dbc9311dc841ae3b81f4d756827ec1f41c9da3e083ff1289"
+
+[[files]]
+file = "config/tconstruct-client.toml"
+hash = "30d1a5da6c407e0f9b6aa8763e4a1fda083b4b61f72348e9215799c76d703de6"
+
+[[files]]
+file = "config/tconstruct-common.toml"
+hash = "9a4812765fe59786feff3f0dc878b3d21b3a4cb6b8851df617fc380aefa12f85"
+
+[[files]]
+file = "config/twilightforest-client.toml"
+hash = "1b2917f90dfe442cd0ca51eeed7be7d55d169f7c4e2df0ab22971282e9fc901a"
+
+[[files]]
+file = "config/twilightforest-common.toml"
+hash = "abac9a11354baa870579608cc7f924493a1e7e036fc31f854417eec3994d1cad"
+
+[[files]]
+file = "config/vanillabackport-client-1.toml.bak"
+hash = "052eaf118b370bf5ee1887148ad37e5ab1daa97e5c79a9af8040f8538cf34024"
+
+[[files]]
+file = "config/vanillabackport-client-2.toml.bak"
+hash = "278777e9cc14ece4fd05b206c8f412ce9434aa4bd6e2c5e64bb761f41ee7c5a4"
+
+[[files]]
+file = "config/vanillabackport-client.toml"
+hash = "052eaf118b370bf5ee1887148ad37e5ab1daa97e5c79a9af8040f8538cf34024"
+
+[[files]]
+file = "config/vanillabackport-common.toml"
+hash = "0d5433963f08ceceb1ff1cf0bcd589c90aa06a7132a55008a25e8105ba666f33"
+
+[[files]]
+file = "config/villagertradingplus/villagertradingplus-1.0-config.json5"
+hash = "7693bc12cb99ae399db9c9719a14e4d20c1a0a90e755ce5ac1fe6cb21af34970"
+
+[[files]]
+file = "config/vinery.json"
+hash = "8f1ff306405c71e61c3bb830b3fbbc195f761cbf89418fd5a339f3f512ee54c5"
+
+[[files]]
+file = "config/voidz.json5"
+hash = "f4c5a0d0a31bbc198b8ecc26cdc58851cf1e102a1e5ec3ee1c8e4302fd0b1dc7"
+
+[[files]]
+file = "config/whisperwoods-client.json5"
+hash = "7c10479df477a8c1eb09267c20b9f82485ea1b4ded079410182cc7058bbd19ff"
+
+[[files]]
+file = "config/wildernature.json"
+hash = "ebef10b2bbbc025766fb34b1cd31c46f3fbc3d35454144aa8e2a3dca3f33a01b"
+
+[[files]]
+file = "config/wizards/items_v4.json"
+hash = "afc3cf6895b3ef4e412e73580326bad5b1617a01b64fc898566632480fab0975"
+
+[[files]]
+file = "config/wizards/tweaks.json"
+hash = "4568418cb62da85fa6a4a88a5c332d7c786ba3f4b872d7dfc05b09619b85c9ea"
+
+[[files]]
+file = "config/wizards/villages.json"
+hash = "4f7d44cb2b2588446db0886af941fb2c4194d15bfba7d303de1ca0d2879cff31"
+
+[[files]]
+file = "config/xaero/lib/client.cfg"
+hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+
+[[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+
+[[files]]
+file = "config/xaero/lib/profiles/default.cfg"
+hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+
+[[files]]
+file = "config/xaero/lib/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/minimap/client.cfg"
+hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
+
+[[files]]
+file = "config/xaero/minimap/common.cfg"
+hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_client.json"
+hash = "d44155ad6524baf93af689dcc2f7bab16d1989475f4c91a88ee526687e4957ec"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_server.json"
+hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "ecb28f94dc9c2d2ee2a19d3783b05ce4ce5416368dad37f3002fe249f5c8d386"
+
+[[files]]
+file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
+hash = "6397235cc96eac406d78dc993db650527183bfb7b69a993818d66e0937358761"
+
+[[files]]
+file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "9e1877c0fae35b98a139b86199a1e19e2425179a1bf8415e6bf9d1a5c7827638"
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaerohud.txt"
+hash = "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
+
+[[files]]
+file = "config/xaeropatreon.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/yigd.json"
+hash = "40f1b1ed8b34a549ec43da3110165c1ce1f4163f83e735c4f2d81a90f3ac0914"
+
+[[files]]
+file = "icon.png"
+hash = "aba93480387ce59f4f8ec4157ec0c07b3c8243088df535bc9cdd61acd8e869a2"
+
+[[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "790c54d5340dc94eedd2259d08386555d00a41b4bb9a7fc5daad90a8b7a4ea51"
+metafile = true
+
+[[files]]
+file = "mods/accessories.pw.toml"
+hash = "dbc54d9a4352142d4960d58263f29144e6bc8032e7434db5bbef6de8ce7053cd"
+metafile = true
+
+[[files]]
+file = "mods/adventurez.pw.toml"
+hash = "8db0f02cb97fb54d8389c6c2f5a84590918d37220c02ae0e352e2c48296a9897"
+metafile = true
+
+[[files]]
+file = "mods/ae2.pw.toml"
+hash = "cc1729f84e3a263b4975d2d4a2ede9bd45d3e2ba013b3513e77da434790b0346"
+metafile = true
+
+[[files]]
+file = "mods/aether.pw.toml"
+hash = "540e16067594af29f97de18901bdc0f3e58a2ad8bb3f8db1a821a1bdc7a04da5"
+metafile = true
+
+[[files]]
+file = "mods/alloy-forgery.pw.toml"
+hash = "9b0d25a3af287cfca7f9036bc1e2b684b81f27118873c9b857a68a904fcf0f03"
+metafile = true
+
+[[files]]
+file = "mods/ambient-environment.pw.toml"
+hash = "0c9be3f4c577a9636fdeec7bef4cb7b68717c338a4c91680b4ef4a32d81876ca"
+metafile = true
+
+[[files]]
+file = "mods/another-furniture.pw.toml"
+hash = "fcd519f9a6cde99970fd2d9ce3cfe751b558b6efd5d10d263b2866170d34c828"
+metafile = true
+
+[[files]]
+file = "mods/anvil-fix-reborn.pw.toml"
+hash = "4bfa0092ab888ecf64f8ad2d116a1d8150add9305b88def65b8ba9cbce6a7531"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "c4113695bbd89edcc54013127961f2f49672b818bf645a1783600ae2eb6d9566"
+metafile = true
+
+[[files]]
+file = "mods/archers.pw.toml"
+hash = "912e520e6354767abde1d979be1a84384144f008bc2ff63552dad125e02f01e4"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "77ff1432123c57983a848a27047a265ddf10d3a76a17c7c9b2dd7e77a042d711"
+metafile = true
+
+[[files]]
+file = "mods/artifacts.pw.toml"
+hash = "1d4a95dc2d6148dd069402967df6525259bb094b48db02dbd44459333565906f"
+metafile = true
+
+[[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "af312102a4d21bb736af269474ec561ae5ab2019475c990b8482d94cac798e41"
+metafile = true
+
+[[files]]
+file = "mods/azurelib-armor.pw.toml"
+hash = "1ed2d8959540d8eeed30c11fc08e0e86f4556161c709972bf120f342679e0566"
+metafile = true
+
+[[files]]
+file = "mods/better-combat.pw.toml"
+hash = "3b7092310bc0f904df63b3801c2941f42323ad187283f8ea0e3eebe49ba86870"
+metafile = true
+
+[[files]]
+file = "mods/bewitchment.pw.toml"
+hash = "8edcc925bf51f4870bcf23f731c2c82dd28654e3e8b47434bf106e4c877279f4"
+metafile = true
+
+[[files]]
+file = "mods/biolith.pw.toml"
+hash = "fc2c27282ae466d667001e16132378f4cee1410b05229124242c80256fb7517f"
+metafile = true
+
+[[files]]
+file = "mods/bobby.pw.toml"
+hash = "73e80cdeb1ac3a3d3d7329687c8090a7468d133080086077e0f6b04dbe23cfc0"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf-lib.pw.toml"
+hash = "dc8aa7a6717bc483c9215c7f1a0e1d2329b2ea88219eddfdc6e52586ca1c499f"
+metafile = true
+
+[[files]]
+file = "mods/botania.pw.toml"
+hash = "184dc193ab5e2cf3fa22c50240f3ec91f70e2d899d6f5d46cc7f1c98b65d1beb"
+metafile = true
+
+[[files]]
+file = "mods/cardinal-components-api.pw.toml"
+hash = "7b7dd8144f135c7a8a2aabfd30da882190db5d0ba4b8ebb481d9e4b243acba38"
+metafile = true
+
+[[files]]
+file = "mods/chipped.pw.toml"
+hash = "b191ad03ac03f4103f182daa755640b6042801723cb2587b426e188a30487d94"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "4737f39234f9cf1faf075ea80228ce38982e56cc9df8a277aff3a0e10e4005ad"
+metafile = true
+
+[[files]]
+file = "mods/combat-roll.pw.toml"
+hash = "43b238342737de632a975d2e9530029a0e16935b4f5417f49025c7435e00f9e0"
+metafile = true
+
+[[files]]
+file = "mods/comforts.pw.toml"
+hash = "0d0951c3e455a8095b513fac609d4f82920a8394fc8f0fcc6a08caf0581a07c6"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "9902bad2b5eddf999c7ffe82fe1ff1238f949910929390b7106471e40b5d9624"
+metafile = true
+
+[[files]]
+file = "mods/create-fabric.pw.toml"
+hash = "7a15f3158ae01bee1555bdf0929a4132befea7accc2f20e47ec24cda2cb33bb6"
+metafile = true
+
+[[files]]
+file = "mods/create-power-loader-fabric.pw.toml"
+hash = "e751d7b4f3a287d4f1366f3ac0f0f615b75991484a14ef18b53adc7cff8614e1"
+metafile = true
+
+[[files]]
+file = "mods/create-steam-n-rails.pw.toml"
+hash = "8e3c459d5505aee5d450210190f8ab2060a9688b5b978c6cf240be555dd92e85"
+metafile = true
+
+[[files]]
+file = "mods/createaddition.pw.toml"
+hash = "aaccaf8ba74721407733ea1f06212bf1024f279801fefbc1dfb32f6039ce8647"
+metafile = true
+
+[[files]]
+file = "mods/creeper-overhaul.pw.toml"
+hash = "8a52b29dcb10dfecbb13daf5f98b77567cba35506afc54c01a1595877ac00991"
+metafile = true
+
+[[files]]
+file = "mods/croptopia-delight.pw.toml"
+hash = "65eaade0589a84a38a58ce041c8ee4b89319c6b94d7545727f8b01f6c3c09393"
+metafile = true
+
+[[files]]
+file = "mods/croptopia.pw.toml"
+hash = "f30039d863b282efbb5f81b78a66b1d687436e4f098fc8c1d7f736b2c9ac6df2"
+metafile = true
+
+[[files]]
+file = "mods/death-knights.pw.toml"
+hash = "d8e25482f7198bdbace67a0b9b0b35bfff0091efa06e7ea9aca54dffefc286ca"
+metafile = true
+
+[[files]]
+file = "mods/dungeons-and-taverns.pw.toml"
+hash = "72fac77d4ee60651f423b5be13399da68fecb81596d97dcafa96b56c379fad11"
+metafile = true
+
+[[files]]
+file = "mods/eating-animation.pw.toml"
+hash = "bb5c96d480cfe81ed855b6aa249cdf64e0c55957762e0460502fde18f83cc77a"
+metafile = true
+
+[[files]]
+file = "mods/effortless-building-fabric.pw.toml"
+hash = "f9b15dfee482f2bcee5f0a9ea0f87dcaffbfe2a717a65ede65c6c5b3d8f587e7"
+metafile = true
+
+[[files]]
+file = "mods/emi-loot.pw.toml"
+hash = "8301480b269a7a89134ec2fad81d7baf6af13baa7ea1beeef9a21bd3cd539070"
+metafile = true
+
+[[files]]
+file = "mods/emi.pw.toml"
+hash = "56aa0a3036cc155609e1d96952a3588a9b1db53d4c65038e8b15cec301c31134"
+metafile = true
+
+[[files]]
+file = "mods/emitrades.pw.toml"
+hash = "8bb7a404537054943011da18d35856983d3a737d0c42fcac6cdf297f251e4be5"
+metafile = true
+
+[[files]]
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "b183795371dd3da1e8e9a8419190ee96771f91196c8566be35c6fadea3773048"
+metafile = true
+
+[[files]]
+file = "mods/enderman-overhaul.pw.toml"
+hash = "1f1d95caeeafa9f66606d4af0daa2acfb2ab39712010c1841cb77d2991175a81"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "d2721a729cbe2669cd33721b55c575e573845a72af23d17ed6bc6ee6fd962bbf"
+metafile = true
+
+[[files]]
+file = "mods/epherolib.pw.toml"
+hash = "c18ec4f4913eb006aa7c2b08a8047613a610eff881fea1149d36259b4d451403"
+metafile = true
+
+[[files]]
+file = "mods/eternal-attributes.pw.toml"
+hash = "7ed3ab99bc1366f59dc0760ccdcd46ba01b4184547c1308fefe05642a5118c7d"
+metafile = true
+
+[[files]]
+file = "mods/extra-mod-integrations.pw.toml"
+hash = "1ee50ee74913f11b538fd84fe31e11db6b2b3f712dee6e1c2c306106f23485db"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "dbd79da3dc6d70ba642120e18dd95ed904e484ba4051aae29d7b6bdf3f08bffe"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "b6acd0feff348c46e1802f11d0b18dbb82631604c75592eb9df0f77800d812fe"
+metafile = true
+
+[[files]]
+file = "mods/fallingleaves.pw.toml"
+hash = "376de5f8f50666afb100864a9f5f8497ed61d586ab8a211996c8abc56bf7c67b"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight-refabricated.pw.toml"
+hash = "4d4fa69fc851a2cba8030da5683e642366265a9205db1e85531de2e72e667774"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "7c80079f8907c29bba18bd6bfd1eeeade4be790a39ff0e358d6e72441dd8108f"
+metafile = true
+
+[[files]]
+file = "mods/forcemaster-rpg-class.pw.toml"
+hash = "f0815fa1d7695f831c29cf2322800e7cabd3f7f42f4c7ff4119c7bbf85a0512e"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "324a179d92186b13ec7059000e01739e1e627fd08eade9b59962e968d6292f6b"
+metafile = true
+
+[[files]]
+file = "mods/framework.pw.toml"
+hash = "c9aa6e22c42691cbe9da4b02d0ba56d736923841221700b4e184736874728a14"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "91ba5dae02c6c4dd659616ec19644269539e06dca1acc5b42ca4c92fb091441f"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "c84384f416a97ee0cd36f79282c8e355c5969d6459b9f7f18741db270a4f9f68"
+metafile = true
+
+[[files]]
+file = "mods/grind-enchantments.pw.toml"
+hash = "c84097ac77a7aca3f1cb5eb53e23621a7bc371bf2d76266711a2430a836f32fe"
+metafile = true
+
+[[files]]
+file = "mods/handcrafted.pw.toml"
+hash = "fc3288f8953b692024d8f447dc015baf2e7a5283deed933188943d281dab6790"
+metafile = true
+
+[[files]]
+file = "mods/hephaestus.pw.toml"
+hash = "e6074465baf80958b499121de605a906dbf422ec85e1fdb2e68740a3764c1a27"
+metafile = true
+
+[[files]]
+file = "mods/hephaestusplus.pw.toml"
+hash = "ce935544577e834251258aa6130216f5d20d4ec3049366183f7449feb2a72bda"
+metafile = true
+
+[[files]]
+file = "mods/hex-casting.pw.toml"
+hash = "6112c6bdea8ef3e35cbe068314e8403e79949b67505bb4f5b5b8a47f792f769b"
+metafile = true
+
+[[files]]
+file = "mods/hexal.pw.toml"
+hash = "32ab716a2399e3de58a82e01a6fcbfb352bd289cbc404322c2c38049c56beb13"
+metafile = true
+
+[[files]]
+file = "mods/hexical.pw.toml"
+hash = "276d33ed40f9d5145107fdb43982c77bd0f0deadb04ca4172b5745e703d61998"
+metafile = true
+
+[[files]]
+file = "mods/hierophantics.pw.toml"
+hash = "1d61dea13b129a421b8a0db80d1274e0737b3473a8b4a9f8570cc8402e1fdd79"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-api.pw.toml"
+hash = "1b77b7ca5af0d6b5454536c0eeb1b5fb91c5a6b38fc6cd6aeabb64ce00eb5350"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-aquatic.pw.toml"
+hash = "e8ba90f450523e8b8a8f9ae9a76092efb1c22ae40c580eb57765c48940be2288"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-delights.pw.toml"
+hash = "e953633af946a8a2cc2f0feb5a99bb630b87758d287bb974ec4f81393cf90353"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "853255c3ea6b118dd1f42943cc353c92c45626d58996edfd520fdbe94f1efc2f"
+metafile = true
+
+[[files]]
+file = "mods/immersive-furniture.pw.toml"
+hash = "6a73953548be5bac232510da191c209b3c6d99c149529be4ff2362b7dc87c00e"
+metafile = true
+
+[[files]]
+file = "mods/immersiveportals.pw.toml"
+hash = "a67cb26cb7276ffa4c797ec6dac70e893b211537a81ecba6f9714c7b9e40b750"
+metafile = true
+
+[[files]]
+file = "mods/impersonate.pw.toml"
+hash = "931406cf512527dc6ab2168bb410dd172e423a8ebccba97401a0583ea599cb4f"
+metafile = true
+
+[[files]]
+file = "mods/indium.pw.toml"
+hash = "ec0e252c91555b61ba6132207c925d95e85e26ca16f8082e47b367860a70cc88"
+metafile = true
+
+[[files]]
+file = "mods/inline.pw.toml"
+hash = "614f466be421c997daddb18c25fd66f13674fb498635a70bc7db8cd76f1a5050"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "e3c1f7c63cb2b5e392c224ef7da6b0e9df6e024e67a451985697ff2b8ecaa321"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "11dea11da41466dcc09711c2dfa4838107425a294e6bdaba9300d2677a9556ee"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "88829a337433000990d30f3ff970a936693fce85c14f5a216738c7f9d9583160"
+metafile = true
+
+[[files]]
+file = "mods/ledger.pw.toml"
+hash = "3648be6ecd6ee3386680b1cae1c13d65419ade90599a7a1d1c02359f42d95faf"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-bakery-farmcharm-compat.pw.toml"
+hash = "ada66fae8213099f9a87a032f924857a727424fbdc1ff6ff6bb3e5cb8198bbd1"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-bloomingnature.pw.toml"
+hash = "0d3a1167e6a75bd5d839277b7d658cd08c6e99251705271555b2e33fc744c237"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-brewery-farmcharm-compat.pw.toml"
+hash = "682ad2a8caa12699595fb4cce8a5a6618a287f940b27529ac70e91828b87a2da"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-emi-compat.pw.toml"
+hash = "5a59bad55280b2d9ad639a9c26e19739091616a9cae8f221f856c55ddce86a18"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-farm-charm.pw.toml"
+hash = "dcdde8558b239888d6fd15d516c0f02be9ba80249b3d0b63f0ef557970f4155d"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-herbalbrews.pw.toml"
+hash = "d34cc56862b99eadf78f7cdd05eb093e5a1545dc3d2deb1743b4fb80b3716b50"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-vinery.pw.toml"
+hash = "d981aec749a39840d1fffe6f34d8632882db6f74e9208b5758e09f6684923b39"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-wildernature.pw.toml"
+hash = "3b0cdf181bb102bd75dd06c403c1122f59071f172f78fbd58aca9117f51d9301"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "3d21f13970fdd89524a8e0520c8a6ec774a6fe4b37b49d295e956e17dc9ffadc"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "9ebfa2196cfb60fd4e3da48bc77a50a855976136f1a14b5c5822da8e56a288c7"
+metafile = true
+
+[[files]]
+file = "mods/majrusz-library.pw.toml"
+hash = "91f147772db049bc003894a4f28082564bdbd724b8398ce111d97d7a45cfa113"
+metafile = true
+
+[[files]]
+file = "mods/majruszs-enchantments.pw.toml"
+hash = "afd401e9896011af9b532e04cd8b159eedf8310a650f4cfd2c695a6a49f2659d"
+metafile = true
+
+[[files]]
+file = "mods/modern-industrialization.pw.toml"
+hash = "d619b82eb47d544b8465f483b9d671fa275d1114ae8c2126d6bd56c06348c551"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "fd154e3e5956017a5fdff17b150e91a3ba607897d4b01382a9194a197a3153ee"
+metafile = true
+
+[[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "9c47cc3844aea6175f73e4385f7c081c88c57faf63e2d65a7c3d5025bdffca67"
+metafile = true
+
+[[files]]
+file = "mods/monolib.pw.toml"
+hash = "06863d48ee7fff2ae3f600c339f42de0b0a50d6eb86c4c9d9de958325732b05c"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "b75392e37d23cde27941d95f70e336ecd3d396897d677835b3c99c98fa27badb"
+metafile = true
+
+[[files]]
+file = "mods/more-rpg-library.pw.toml"
+hash = "b253ddfba904ad42df0bd4abfc1f3217680cc0a8572450f68e25834cb6ddc9ec"
+metafile = true
+
+[[files]]
+file = "mods/moreiotas.pw.toml"
+hash = "9323f21627b675baf1d4b03d0fb074dd9bb5916d1c761eb0bc30305dd0bf0ba0"
+metafile = true
+
+[[files]]
+file = "mods/mutant-monsters.pw.toml"
+hash = "5ffd3ae9b6996a68934f822b6515d0bb559eef2c96fbc2f78db51018ebe6c086"
+metafile = true
+
+[[files]]
+file = "mods/mythic-mounts.pw.toml"
+hash = "ce6ef84bbc1f929a47801732a78dead4ef9ce3fec9ab40b665da804faa0cb7e0"
+metafile = true
+
+[[files]]
+file = "mods/mythicmetals.pw.toml"
+hash = "0fde23320f16d111f8affc7a66ac243caddcf30efee18fbb96f2febe6498d2dd"
+metafile = true
+
+[[files]]
+file = "mods/naturalist.pw.toml"
+hash = "e538b10448f3c1cfa55fb9568894d0458fa1732fd874583059b91c4d972c2a30"
+metafile = true
+
+[[files]]
+file = "mods/necronomicon.pw.toml"
+hash = "acf963eec4999566d49abf0367e495eca0284f4b77ff07d1f4660a9ced4fe230"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "1a073701edb33670fee185cc859e66a53001d25c5f04b81069233a14a653d1df"
+metafile = true
+
+[[files]]
+file = "mods/observable.pw.toml"
+hash = "55a4383aec26c68229b9b9818adb64abc118feb128b56c7990a4bccdd555d36c"
+metafile = true
+
+[[files]]
+file = "mods/owo-lib.pw.toml"
+hash = "c65fdd7522fde89bc2871aaa6038290b1abc627eba8fc5c41b650b6bf4049dbc"
+metafile = true
+
+[[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "60f9835088f208c7f9eaef9d5ad8ab4ecb370a9e76d36a837eee471b23ea909b"
+metafile = true
+
+[[files]]
+file = "mods/pal.pw.toml"
+hash = "9f9c6d29bda94e69cae088142133916e0a71a392ee109374928023a13a1e4477"
+metafile = true
+
+[[files]]
+file = "mods/paladins-and-priests.pw.toml"
+hash = "1aecf67a649b9446192c537c4e5b72f1fc335bf8974811ea3c399b5b3a6411db"
+metafile = true
+
+[[files]]
+file = "mods/paladins-furniture.pw.toml"
+hash = "3adae732d6da0fed47f0a77dc6188a31aa591edb8c882869613f9ea7aa5a0017"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "2954c417b5964bc837e2739140e9660813b9f8bfc5152ef571c481f221a696e0"
+metafile = true
+
+[[files]]
+file = "mods/paucal.pw.toml"
+hash = "8a9c63f1def22a53a3a3d898e614ac0de9e8a33cbd5b49eb646baa6992f4bf99"
+metafile = true
+
+[[files]]
+file = "mods/pehkui.pw.toml"
+hash = "4888a7ace02137b347e16e63eb9f8a8d232319950c17387ca1e8ede15faf1757"
+metafile = true
+
+[[files]]
+file = "mods/platform.pw.toml"
+hash = "5e0eaa9ece967afc1468a40861541feb9dcb6605c45fb6aaecd7c87bafa35c7a"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "ae055c8ebdd501dc0496d27ba148b5bda23097eb2a35dd34a25cf1118f6d0b38"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "f8fc7312612347479435aeca2d1a6365cd91aad7fa0f76d1e2463d93a7be89e3"
+metafile = true
+
+[[files]]
+file = "mods/porting_lib.pw.toml"
+hash = "25487841598b1ca9dd946252bc69e05d5c65c093af67037574b6325a88953610"
+metafile = true
+
+[[files]]
+file = "mods/presence-footsteps.pw.toml"
+hash = "233393168feb9b6397ce5bb1363048e356ac6401b1accaa91c279a48effeffc5"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "cb20a6eadedde016ccb6da733067201c1f97f90c54d2a3d926067a98c2b0dca6"
+metafile = true
+
+[[files]]
+file = "mods/ranged-weapon-api.pw.toml"
+hash = "b738780f7314c0fd2bb9809a36c7a461df2ac8b9232c215c12ee80697bda98bb"
+metafile = true
+
+[[files]]
+file = "mods/refurbished-furniture.pw.toml"
+hash = "3011f10e48dc4ab825328ce7573fc05d755f0c017a244f37c357138369ca9b81"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "756f66d5d990654e81ce0aa9d94371015965d437b0d3b93fcd6605c57eb600bf"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "1dddd32eb2e75199e8b2bbb7eac3a88c4d513ad62ae90c986d5f75216608d0df"
+metafile = true
+
+[[files]]
+file = "mods/revelationary.pw.toml"
+hash = "4acffd0350d0863fcacec77d5bc09e5f0dba45484a3be7096d19280f752f054b"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "a84edcab4446b81a49eb48f9f5ddf58a34017e5bc0da3643d696d7c9b651766c"
+metafile = true
+
+[[files]]
+file = "mods/ribbits.pw.toml"
+hash = "3d54a2f5078b0c329b72ccb207a20ee297b1cface215e461f06c76e13e9bdf4b"
+metafile = true
+
+[[files]]
+file = "mods/rimware-1.0.0.jar"
+hash = "809c923ef472fff7ceeb06282ce3b8e08084d4e8889b16c6d4742ae70f0966e5"
+
+[[files]]
+file = "mods/rogues-and-warriors.pw.toml"
+hash = "e8a0e83e54f7aea4fd4c955241b6fc1fc2c097eabce50d42ffbd60e26bbca220"
+metafile = true
+
+[[files]]
+file = "mods/rottencreatures.pw.toml"
+hash = "f36681ffe1d0750100d25abae52d747229ea1c032e73d56b4daf504627fbe4f0"
+metafile = true
+
+[[files]]
+file = "mods/runes.pw.toml"
+hash = "6687d417c5aeacde9d75cf28f2dc1d125ca63d677fde3d75a6666c3306789281"
+metafile = true
+
+[[files]]
+file = "mods/shield-api.pw.toml"
+hash = "a2847f3c88773ed8358c3f4aa0de84f673a187b724d87151425c91ae120e7cfa"
+metafile = true
+
+[[files]]
+file = "mods/simply-swords.pw.toml"
+hash = "c888876b5477e6f1ee3907a3d932b9617e00c699c9b5e92085bc43f9cc6a7087"
+metafile = true
+
+[[files]]
+file = "mods/simply-tooltips.pw.toml"
+hash = "506e4a6a94f316c7e84dff15b01e3122040e4cd6052c7ddae1cb6ef5ac1608b2"
+metafile = true
+
+[[files]]
+file = "mods/slice-and-dice.pw.toml"
+hash = "7797a46c6a9062e063c50afc3565b58d43e527a853eb9e8f5a93c516285c1991"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "196310c8f35ff43df20828f78aeaa532c62faa036c58a913ca9d419cfa39c2d4"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "a2913a352e3a3def926838fd485f5800a9182fbac935825d44ff9ce548bb5338"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "269acb427f14832a51eea0f70c4e6039a7cf8747e12b70efc16eed74ec64f977"
+metafile = true
+
+[[files]]
+file = "mods/spawn-mod.pw.toml"
+hash = "0030df0cb1dfb5906173e1594125e72e1c633335ecb90ed8f4a42d9ae11f25b8"
+metafile = true
+
+[[files]]
+file = "mods/spectrum.pw.toml"
+hash = "245039eebb136c0749a3eec0090025900b4ef93d83fc6025b4a9d7fe6d94ae07"
+metafile = true
+
+[[files]]
+file = "mods/spell-engine.pw.toml"
+hash = "8e76e1bb68019d3308bc71e8477b1e60763ac2c031a7eeb1c90d7ebb668b2241"
+metafile = true
+
+[[files]]
+file = "mods/spell-power.pw.toml"
+hash = "5ec60a3f86ba9f47a16f9d93f74adde996f92722b8d212fbc21e5b59d93880ea"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "08be4127e91d40856c931550cfa74ef1cf056146d5a8ad06b7908fb36cf12846"
+metafile = true
+
+[[files]]
+file = "mods/the-graveyard-fabric.pw.toml"
+hash = "40156df5d28eb0f68dfac818adfe12ad421c164bb57c11a6b52e471f9b69f53a"
+metafile = true
+
+[[files]]
+file = "mods/the-twilight-forest-unofficial.pw.toml"
+hash = "e122a7f343f45be5d58cdbac29900d72a9a3898115fa5fd1db528c91279396b5"
+metafile = true
+
+[[files]]
+file = "mods/trinkets.pw.toml"
+hash = "4fa32d82cb31f1be5d82aff5a69983ee0deec113dc2f8b70a04fd90b94cc1929"
+metafile = true
+
+[[files]]
+file = "mods/twigs.pw.toml"
+hash = "6ad1c86ab1b3d3589b03e99668a8d518343a444c0f8974d20cab6c7119bf3f31"
+metafile = true
+
+[[files]]
+file = "mods/unlocked-typing.pw.toml"
+hash = "9c2ca87d3750e0965baa2e03fb287ab0d08cf327bf9981d1d7e5297c244b23a7"
+metafile = true
+
+[[files]]
+file = "mods/vanillabackport.pw.toml"
+hash = "e537bd124757d98cccd13f2bae11e22aae5b63b9c4f8230500b7ded4d682c530"
+metafile = true
+
+[[files]]
+file = "mods/villagertradingplus-fabric-mc1-20-1-1-1-1.pw.toml"
+hash = "1c5d840109c7ce91546797dde14929683e73c0733545c018e76e0926da3886a0"
+metafile = true
+
+[[files]]
+file = "mods/visuality.pw.toml"
+hash = "559090d7e55e2ca426c07a5ba018e063880076c87e34e3579b0a96c58674a8b0"
+metafile = true
+
+[[files]]
+file = "mods/voidz.pw.toml"
+hash = "a1fb4f44681ba1c039c172b14bdc6474ce05751838db4576c9a95dd1c4a05dec"
+metafile = true
+
+[[files]]
+file = "mods/whisperwoods.pw.toml"
+hash = "444f7367235e0d198e88f65c72085b9234a8f6353e7fd19001863c303538e655"
+metafile = true
+
+[[files]]
+file = "mods/wizards.pw.toml"
+hash = "243a6fcf371765b5602db7152d8e74304d130d0acc752aa41e8d971e408b4efb"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "145b63e6411bf86ea566a9fd8108eb88a74c9539c446f1c3879cdebd3aa2ac6b"
+metafile = true
+
+[[files]]
+file = "mods/yigd.pw.toml"
+hash = "74b1680f3ff8ba55c20d50f33c4c1fd7569302e1d8ec495e8ef2117844184a4f"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "85fc992aa4f1abbedf6aa29b112b67b38fa83b2991112110758881a63a59937a"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "05607bf5fde0fdf12967f121775dc81d0c69cbe4cd8d82c55468f74154f75802"
