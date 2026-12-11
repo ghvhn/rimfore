@@ -1,12 +1,12 @@
 name = "Rimfore (Bobby - No Shaders)"
 author = "ghvhn"
-version = "1.0.4"
+version = "1.0.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "51901ccbbf3e1c9e40eb6b76b62f3b077cb5369d89677f4123dadf75ba6a1c21"
+hash = "03597582a57410dcee5aba68046aaa67ad5be800d26e74d6a25aff7d6faaa2af"
 
 [versions]
 fabric = "0.19.5"
