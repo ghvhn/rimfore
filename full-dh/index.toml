@@ -1611,7 +1611,7 @@ metafile = true
 
 [[files]]
 file = "mods/rimware-1.0.0.jar"
-hash = "865ea6e026970f40da82ddc201a40bcc160c023bbb328a633bbb48070a55a872"
+hash = "f4a07eb597969dca77e6da488b83bef7d2471687676c1abdccfa559063cd566a"
 
 [[files]]
 file = "mods/rogues-and-warriors.pw.toml"
