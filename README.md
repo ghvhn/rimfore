@@ -11,12 +11,13 @@ Pick the tier that fits your PC—every tier shares identical gameplay/server mo
 Works natively in **[PrismLauncher](https://prismlauncher.org/)**, **Modrinth App**, and **ATLauncher** (no manual CurseForge downloads required):
 
 1. Download the `.mrpack` for your tier:
-   - **High-End PC (Distant Horizons + Complementary Shaders):** [Download `Rimfore_Full_DH.mrpack`](https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Full_DH.mrpack)
-   - **Mid-Range / Laptop with Shaders (Bobby + MakeUp-UltraFast):** [Download `Rimfore_Bobby_Shaders.mrpack`](https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Bobby_Shaders.mrpack)
-   - **Limited PC / Integrated Graphics / Max FPS (Bobby, No Shaders):** [Download `Rimfore_Bobby_NoShaders.mrpack`](https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Bobby_NoShaders.mrpack)
+   - **High-End PC — Multiplayer (Distant Horizons + Complementary Shaders):** [Download `Rimfore_Full_DH.mrpack`](https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Full_DH.mrpack)
+   - **Mid-Range / Laptop with Shaders — Multiplayer (Bobby + MakeUp-UltraFast):** [Download `Rimfore_Bobby_Shaders.mrpack`](https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Bobby_Shaders.mrpack)
+   - **Limited PC / Integrated Graphics / Max FPS — Multiplayer (Bobby, No Shaders):** [Download `Rimfore_Bobby_NoShaders.mrpack`](https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Bobby_NoShaders.mrpack)
+   - **Singleplayer / LAN & Dedicated Server (Full Worldgen + DH + Shaders):** [Download `Rimfore_Full_Worldgen.mrpack`](https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Full_Worldgen.mrpack)
 2. Drag and drop the `.mrpack` straight into **PrismLauncher** (or **Add Instance → Import**—you can also paste the download URL directly into PrismLauncher's Import box).
 3. Configure **RAM & Garbage Collector** in **Edit Instance → Settings → Java** (`.mrpack` files cannot set launcher JVM flags automatically):
-   - **Memory:** Set **Maximum memory allocation** to **6144 MiB (6 GB)** for `bobby-*` tiers or **8192 MiB (8 GB)** for `full-dh`.
+   - **Memory:** Set **Maximum memory allocation** to **6144 MiB (6 GB)** for `bobby-*` tiers or **8192 MiB (8 GB)** for `full-dh` / `full-worldgen`.
    - **Java arguments** *(strongly recommended to eliminate lag spikes & stutter)*:
      - **PrismLauncher default Java** *(Microsoft OpenJDK 17 / Adoptium Temurin 17)*:
        ```text
@@ -37,6 +38,7 @@ Works natively in **[PrismLauncher](https://prismlauncher.org/)**, **Modrinth Ap
 | **[Full + DH](full-dh/)** | High-end GPUs & CPUs | Distant Horizons `3.4.0` + Iris + Euphoria + Complementary Reimagined `r5.10.1` | 8 GB | Modpack Update Checker *(ON)*, Colorwheel *(ON)*, EntityCulling *(ON)*, Presence Footsteps *(ON)*, Falling Leaves *(ON)*, 3D Skin Layers *(ON)*, Not Enough Animations *(ON)*, Visuality *(OFF)*, Sound Physics Remastered *(OFF)*, MakeUp-UltraFast backup shader *(OFF)* |
 | **[Bobby + Lite Shaders](bobby-shaders/)** | Mid-range PCs & laptops that want shaders | Bobby `5.0.1.1` + EntityCulling + Iris + MakeUp-UltraFast `9.6b` *(defaults to `shadowless_medium`; shadows optional in-game)* | 6 GB | Modpack Update Checker *(ON)*, LambDynamicLights *(ON)*, Continuity *(ON)*, Ambient Environment *(ON)*, Presence Footsteps *(ON)*, Falling Leaves *(ON)*, 3D Skin Layers *(ON)*, Not Enough Animations *(ON)*, Colorwheel *(OFF)*, Sound Physics Remastered *(OFF)*, Complementary Reimagined *(OFF)* |
 | **[Bobby — No Shaders](bobby-noshaders/)** | Limited PCs, iGPUs, or maximum FPS | Bobby `5.0.1.1` + EntityCulling *(no Iris/DH; fast native recursive mirrors & portals)* | 6 GB | Modpack Update Checker *(ON)*, LambDynamicLights *(ON)*, Continuity *(ON)*, Ambient Environment *(ON)*, Falling Leaves *(ON)*, Presence Footsteps *(ON)*, 3D Skin Layers *(ON)*, Not Enough Animations *(ON)*, Eating Animation *(ON)*, Visuality *(OFF)*, Sound Physics Remastered *(OFF)* |
+| **[Singleplayer & Server — Full Worldgen](full-worldgen/)** | Singleplayer / LAN worlds & dedicated server hosting | Full + DH stack **plus** all 14 worldgen/structure mods (`Terralith`, `YUNG's` suite, `Structory`, `Explorify`, `Explorations`, `Formations`, `Trek`, `Dungeons Arise: Seven Seas`, `Noisium`) and server-side `C2ME` + `Chunky` | 8 GB | Same optional client mods as Full + DH |
 
 ---
 
@@ -60,7 +62,24 @@ Want your instance to **auto-update** every time you click Launch (and get an in
      ```text
      "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/ghvhn/rimfore/main/bobby-noshaders/pack.toml
      ```
+   - **Singleplayer & Server — Full Worldgen:**
+     ```text
+     "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/ghvhn/rimfore/main/full-worldgen/pack.toml
+     ```
 4. Click **Launch** — any new/updated mods sync automatically, and you can toggle optional mods in the popup prompt.
 
 ### Fresh Auto-Updating Install (Without `.mrpack`)
 Create a new PrismLauncher instance for **Minecraft 1.20.1** with **Fabric Loader 0.19.5** (**Java 17**), configure RAM & Java arguments as in Quick Install step 3, then follow steps 1–4 above. *(Note: On a fresh packwiz-only install, `Croptopia`, `Framework`, and `Refurbished Furniture` may open a one-time CurseForge download prompt.)*
+
+---
+
+## Hosting a Dedicated Server (Packwiz)
+
+The `full-worldgen` tier includes all server-side worldgen mods plus `C2ME` (pre-configured for Immersive Portals) and `Chunky` marked `side = "server"`, while automatically skipping client-only rendering/shader mods:
+
+1. Set up a **Fabric 0.19.5** server for **Minecraft 1.20.1** (**Java 17**).
+2. Download [`packwiz-installer-bootstrap.jar`](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar) into your server folder and run:
+   ```text
+   java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/ghvhn/rimfore/main/full-worldgen/pack.toml
+   ```
+3. Start the server (re-run step 2 anytime to sync updates).

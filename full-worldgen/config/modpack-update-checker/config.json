@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 9,
+  "currentVersion": "1.0.1",
+  "modpackName": "Rimfore (Singleplayer & Server - Full Worldgen)",
+  "modpackAuthor": "ghvhn",
+  "modpackReleaseType": "stable",
+  "updateCheckerId": "https://raw.githubusercontent.com/ghvhn/rimfore/main/update-checker/full-worldgen/",
+  "advanced": {
+    "bccEnabled": false,
+    "expandButton": false,
+    "updateCheckerType": 2,
+    "modpackMods": []
+  }
+}

@@ -1,0 +1,13 @@
+name = "VillagersTradingPlus"
+filename = "villagertradingplus-fabric-mc1.20.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DhOXUfnP/versions/hSF37DpJ/villagertradingplus-fabric-mc1.20.1-1.1.1.jar"
+hash-format = "sha512"
+hash = "a1f9e2729ad438fd97038d6bad7a82bc7739fd79fa9096a0d812690df5ac0ed4641761c89873c3917f0e06324b545bf129130ce99dc4c2984d4b850cf3196ed6"
+
+[update]
+[update.modrinth]
+mod-id = "DhOXUfnP"
+version = "hSF37DpJ"

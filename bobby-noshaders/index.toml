@@ -115,6 +115,7 @@ hash = "34e9ccc5d052f8791f8feb8af97fe578c1c1435e7426accd87a75a687cfba544"
 [[files]]
 file = "config/c2me.toml"
 hash = "203abedb78bddb9d3a0df704d64e79b36f95787a00ba0a58c5e7531322adf761"
+preserve = true
 
 [[files]]
 file = "config/camera-obscura.json"
@@ -470,7 +471,7 @@ hash = "87fd65de24393d78939110ea4506e10ab028f81e3d2db6c73101a3669b7ad543"
 
 [[files]]
 file = "config/modpack-update-checker/config.json"
-hash = "04b518b1e60343994b99aa0c8abc1dafc5d044f98e28d89376886136143d4c06"
+hash = "4072d2cdb6a4f874548e68597fc6ce1cb56a5912544845b6b94454ec85a43a9c"
 
 [[files]]
 file = "config/monolib-common.toml"
@@ -1726,7 +1727,7 @@ metafile = true
 
 [[files]]
 file = "mods/villagertradingplus-fabric-mc1-20-1-1-1-1.pw.toml"
-hash = "2dbb386edd22c9a111b236413ddc111f24447d52f8e915b68890fe47e63931fd"
+hash = "6721c8ceb9ab5c5a1d7937704dab88f539e3d7a796d1b05bf3c0d598d7a677c8"
 metafile = true
 
 [[files]]
