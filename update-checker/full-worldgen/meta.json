@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "1.0.4",
+  "latestVersion": "1.0.7",
   "versions": [
     {
       "id": "1.0.1",
@@ -36,6 +36,36 @@
       "id": "1.0.4",
       "updateType": "MINOR",
       "releasedAt": 1797006703583,
+      "promotions": {
+        "downloads": {
+          "generic": "https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Full_Worldgen.mrpack"
+        }
+      }
+    },
+    {
+      "id": "1.0.5",
+      "updateType": "MINOR",
+      "releasedAt": 1797009421792,
+      "promotions": {
+        "downloads": {
+          "generic": "https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Full_Worldgen.mrpack"
+        }
+      }
+    },
+    {
+      "id": "1.0.6",
+      "updateType": "MINOR",
+      "releasedAt": 1797010219571,
+      "promotions": {
+        "downloads": {
+          "generic": "https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Full_Worldgen.mrpack"
+        }
+      }
+    },
+    {
+      "id": "1.0.7",
+      "updateType": "MINOR",
+      "releasedAt": 1797022332764,
       "promotions": {
         "downloads": {
           "generic": "https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Full_Worldgen.mrpack"
