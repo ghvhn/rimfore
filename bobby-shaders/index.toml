@@ -411,6 +411,7 @@ hash = "270478924d8bc8bfb4aa2e6a2036682fc4b3e66caafd46da821ca812d84afa88"
 [[files]]
 file = "config/iris.properties"
 hash = "29d09e546e48c3d36b223f1690e2130a6fadf9226fa459d929ccc3422868622b"
+preserve = true
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -803,6 +804,7 @@ hash = "8939df3a10627cf3b9a3cc0e2824337923e9a26d11e60f5a1f7c0cfbd171a574"
 [[files]]
 file = "config/sodium-options.json"
 hash = "d205c75a1fbb5de4e1b7252d832f01216445c6b22cb2f2a5e5f700131238f5dd"
+preserve = true
 
 [[files]]
 file = "config/spark/activity.json"
@@ -1749,10 +1751,12 @@ metafile = true
 [[files]]
 file = "options.txt"
 hash = "05607bf5fde0fdf12967f121775dc81d0c69cbe4cd8d82c55468f74154f75802"
+preserve = true
 
 [[files]]
 file = "shaderpacks/MakeUp-UltraFast-9.6b.zip.txt"
 hash = "b77cd2a3f00e988c980aa98c67496bdd3088ef5e92a341b64e17d0ee921dfea9"
+preserve = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"

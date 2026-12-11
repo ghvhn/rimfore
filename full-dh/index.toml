@@ -3,6 +3,7 @@ hash-format = "sha256"
 [[files]]
 file = "config/DistantHorizons.toml"
 hash = "7cf110d60611132cd6f58201fb2531b91d0e28ff7fe012c0d627730832fa5700"
+preserve = true
 
 [[files]]
 file = "config/MythicMountsConfig.json"
@@ -411,6 +412,7 @@ hash = "270478924d8bc8bfb4aa2e6a2036682fc4b3e66caafd46da821ca812d84afa88"
 [[files]]
 file = "config/iris.properties"
 hash = "fc9ad31e5868b95e266ce795a8b7bf631e913c5d9144ebc960170c7ea8413a19"
+preserve = true
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -803,6 +805,7 @@ hash = "8939df3a10627cf3b9a3cc0e2824337923e9a26d11e60f5a1f7c0cfbd171a574"
 [[files]]
 file = "config/sodium-options.json"
 hash = "6d3adbedeccf4c979a13551af42ef628e54ffbe53fa4c54ab64d7f36cad01638"
+preserve = true
 
 [[files]]
 file = "config/spark/activity.json"

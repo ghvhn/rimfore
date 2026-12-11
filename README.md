@@ -29,13 +29,14 @@ Works natively in **[PrismLauncher](https://prismlauncher.org/)**, **Modrinth Ap
 
 ---
 
-## Auto-Updating Install with Optional Checkboxes (Packwiz + PrismLauncher)
+## Optional: Enable Automatic Updates (Packwiz + PrismLauncher)
 
-Prefer automatic updates on every launch plus an interactive first-launch checkbox prompt for optional mods?
+Want your instance to **auto-update** every time you click Launch (and get an interactive checkbox popup for optional client mods)? You can enable this either on an **existing `.mrpack` instance** or on a **brand-new instance**—your saves, server list, waypoints, keybinds (`options.txt`), shader choice (`iris.properties`), and Sodium/DH video settings are marked `preserve = true` and won't be overwritten on update.
 
-1. Create a new PrismLauncher instance for **Minecraft 1.20.1** with **Fabric Loader 0.19.5** (**Java 17**).
-2. Download the official [`packwiz-installer-bootstrap.jar`](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar) directly from the packwiz GitHub release into the instance's `minecraft/` folder.
-3. Go to **Edit Instance → Settings → Custom Commands**, enable **Custom Commands**, and set **Pre-launch command** to your tier:
+### Add Auto-Updates to an Existing `.mrpack` Instance
+1. Right-click your Rimfore instance in PrismLauncher → **Folder** (opens `minecraft/`).
+2. Download the official [`packwiz-installer-bootstrap.jar`](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar) into that `minecraft/` folder.
+3. Right-click the instance → **Edit** → **Settings** → **Custom Commands** → check **Custom Commands**, and set **Pre-launch command** to your tier:
    - **Full + DH:**
      ```text
      "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/ghvhn/rimfore/main/full-dh/pack.toml
@@ -48,4 +49,7 @@ Prefer automatic updates on every launch plus an interactive first-launch checkb
      ```text
      "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/ghvhn/rimfore/main/bobby-noshaders/pack.toml
      ```
-4. Click **Launch** — pick your optional checkboxes on first launch, and all future modpack updates will sync automatically.
+4. Click **Launch** — any new/updated mods sync automatically, and you can toggle optional mods in the popup prompt.
+
+### Fresh Auto-Updating Install (Without `.mrpack`)
+Create a new PrismLauncher instance for **Minecraft 1.20.1** with **Fabric Loader 0.19.5** (**Java 17**), allocate **6–8 GB RAM**, then follow steps 1–4 above. *(Note: On a fresh packwiz-only install, `Croptopia`, `Framework`, and `Refurbished Furniture` may open a one-time CurseForge download prompt.)*

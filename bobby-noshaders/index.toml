@@ -791,6 +791,7 @@ hash = "8939df3a10627cf3b9a3cc0e2824337923e9a26d11e60f5a1f7c0cfbd171a574"
 [[files]]
 file = "config/sodium-options.json"
 hash = "d205c75a1fbb5de4e1b7252d832f01216445c6b22cb2f2a5e5f700131238f5dd"
+preserve = true
 
 [[files]]
 file = "config/spark/activity.json"
@@ -1737,3 +1738,4 @@ metafile = true
 [[files]]
 file = "options.txt"
 hash = "05607bf5fde0fdf12967f121775dc81d0c69cbe4cd8d82c55468f74154f75802"
+preserve = true
