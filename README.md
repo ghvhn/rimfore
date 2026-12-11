@@ -15,7 +15,18 @@ Works natively in **[PrismLauncher](https://prismlauncher.org/)**, **Modrinth Ap
    - **Mid-Range / Laptop with Shaders (Bobby + MakeUp-UltraFast):** [Download `Rimfore_Bobby_Shaders.mrpack`](https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Bobby_Shaders.mrpack)
    - **Limited PC / Integrated Graphics / Max FPS (Bobby, No Shaders):** [Download `Rimfore_Bobby_NoShaders.mrpack`](https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Bobby_NoShaders.mrpack)
 2. Drag and drop the `.mrpack` straight into **PrismLauncher** (or **Add Instance → Import**—you can also paste the download URL directly into PrismLauncher's Import box).
-3. Allocate **6 GB RAM** (`bobby-*` tiers) or **8 GB RAM** (`full-dh` tier) in **Edit Instance → Settings → Java**, then click **Launch**.
+3. Configure **RAM & Garbage Collector** in **Edit Instance → Settings → Java** (`.mrpack` files cannot set launcher JVM flags automatically):
+   - **Memory:** Set **Maximum memory allocation** to **6144 MiB (6 GB)** for `bobby-*` tiers or **8192 MiB (8 GB)** for `full-dh`.
+   - **Java arguments** *(strongly recommended to eliminate lag spikes & stutter)*:
+     - **PrismLauncher default Java** *(Microsoft OpenJDK 17 / Adoptium Temurin 17)*:
+       ```text
+       -XX:+UseShenandoahGC -XX:+UseStringDeduplication
+       ```
+     - **Oracle JDK 17 fallback** *(if you see an unsupported option error on launch)*:
+       ```text
+       -XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+       ```
+4. Click **Launch**.
 
 ---
 
@@ -52,4 +63,4 @@ Want your instance to **auto-update** every time you click Launch (and get an in
 4. Click **Launch** — any new/updated mods sync automatically, and you can toggle optional mods in the popup prompt.
 
 ### Fresh Auto-Updating Install (Without `.mrpack`)
-Create a new PrismLauncher instance for **Minecraft 1.20.1** with **Fabric Loader 0.19.5** (**Java 17**), allocate **6–8 GB RAM**, then follow steps 1–4 above. *(Note: On a fresh packwiz-only install, `Croptopia`, `Framework`, and `Refurbished Furniture` may open a one-time CurseForge download prompt.)*
+Create a new PrismLauncher instance for **Minecraft 1.20.1** with **Fabric Loader 0.19.5** (**Java 17**), configure RAM & Java arguments as in Quick Install step 3, then follow steps 1–4 above. *(Note: On a fresh packwiz-only install, `Croptopia`, `Framework`, and `Refurbished Furniture` may open a one-time CurseForge download prompt.)*
