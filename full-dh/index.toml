@@ -1101,6 +1101,11 @@ hash = "b4fdf52d53ab71bf73282c5168e9526b6024740d82388d604d6947394e3c7f7f"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "e81c635602878f92af9a9c11b92481b25c7aaf3f68cd015dabf5f67201886401"
+metafile = true
+
+[[files]]
 file = "mods/create-fabric.pw.toml"
 hash = "8e68adf81fbc60629745cdb210fdefb7ecc59e99dd5fa5650c12bf6b43cec54b"
 metafile = true
@@ -1352,6 +1357,11 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "6cd111862bed581843de0d59020256c65a57ed1c3f8de57322a928f53d67eaff"
+metafile = true
+
+[[files]]
+file = "mods/keybind-fix.pw.toml"
+hash = "d4bec8fbdd1d60036b5820db43f02d2df3ca80b4fbf70c3025bef748014b00aa"
 metafile = true
 
 [[files]]
@@ -1619,6 +1629,11 @@ hash = "d873b4bc94bc5cfe1bdfab5c965264f3183cd66c6f8f22a395e449962cb4d5a3"
 metafile = true
 
 [[files]]
+file = "mods/searchables.pw.toml"
+hash = "830270b8e5a34f5621720ae09c4cf716a65d8003a30d585c8b817aba1fde9ac8"
+metafile = true
+
+[[files]]
 file = "mods/shield-api.pw.toml"
 hash = "b09902f82578ffc80dbf1d84aee798c53de0ac8c8b89a5e6284b74e6e32c690a"
 metafile = true
@@ -1689,6 +1704,11 @@ hash = "6a20c60b4fac62bdb4672d7d4400a6df7f4b5aa855d4c04dd6bc9c374304bafd"
 metafile = true
 
 [[files]]
+file = "mods/too-many-binds.pw.toml"
+hash = "5936390c22a31dd0cd568f8830ac513f045a3caa305432833ab73de47916896c"
+metafile = true
+
+[[files]]
 file = "mods/trinkets.pw.toml"
 hash = "ffdb79f5bc29f990e5889f5d159a043c7046b8cd8d79f17f54b44d7ccc2b242a"
 metafile = true
@@ -1747,6 +1767,11 @@ metafile = true
 file = "mods/yungs-api.pw.toml"
 hash = "95940b5fc72e8df82ab3adb72b43d10a37e6d926fbb37c405c9fe50bda27a991"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "4190acfbf8343ba7e1846ad34d92e0eeaff6f9b354bb17b8346e11e1a12dae44"
+preserve = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
