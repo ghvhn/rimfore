@@ -1,7 +1,7 @@
 {
   "check_the_wiki_for_more_information": "https://qouteall.fun/immptl/wiki/Config-Options",
-  "maxPortalLayer": 3,
-  "lagAttackProof": true,
+  "maxPortalLayer": 4,
+  "lagAttackProof": false,
   "compatibilityRenderMode": false,
   "enableMirrorCreation": true,
   "enableCrossPortalSound": true,
@@ -19,7 +19,7 @@
   "visibilityPrediction": true,
   "useDepthClampForPortalRendering": true,
   "enableCrossPortalView": true,
-  "portalRenderLimit": 35,
+  "portalRenderLimit": 40,
   "doCheckGlError": false,
   "shaderpackWarning": true,
   "portalWandCursorAlignment": 2,

@@ -398,7 +398,7 @@ hash = "1d31c4046f7cc37f66cf08c2760fe923ffc7b16001e747b521bd518e5add42fc"
 
 [[files]]
 file = "config/immersive_portals.json"
-hash = "e8a1f8a69d2ac1b0085f172b3c6fa27c82516484498e1b62a29a3a5265128db2"
+hash = "79f21b562a1e41d3edfa6b3889743158caad7e33e01469fa2bf9470fcd1b8615"
 
 [[files]]
 file = "config/indium-renderer.properties"
@@ -1604,7 +1604,7 @@ metafile = true
 
 [[files]]
 file = "mods/rimware-1.0.0.jar"
-hash = "809c923ef472fff7ceeb06282ce3b8e08084d4e8889b16c6d4742ae70f0966e5"
+hash = "c59895d43574202df9c9b8ea30ddbdc8193da318622cc29f16872b6ecb511abb"
 
 [[files]]
 file = "mods/rogues-and-warriors.pw.toml"
