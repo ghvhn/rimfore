@@ -1,0 +1,13 @@
+name = "Exposure"
+filename = "exposure-fabric-1.20.1-1.9.24.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hB899VmG/versions/NZrW0Sbm/exposure-fabric-1.20.1-1.9.24.jar"
+hash-format = "sha512"
+hash = "a2a56dd816ba146f6a69b0dbcc35ef9c40cb5685023feaefe02747d536d036fa7263ab2ee600ddb33cc98a3c3eb5161060bbf23bb38d1744bac88e384b8a2373"
+
+[update]
+[update.modrinth]
+mod-id = "hB899VmG"
+version = "NZrW0Sbm"

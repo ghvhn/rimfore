@@ -282,6 +282,11 @@ file = "config/euphoria_patcher/settings.toml"
 hash = "c672b5aada96a5baeaece7018613c18d84b817c94abf86bf1a600cf43701d9c0"
 
 [[files]]
+file = "config/exposure-client.toml"
+hash = "e07c2c39a206b12c530c5271528fffa91fd9f112f2a57ecd6b7eb3f6f9fc2bc7"
+preserve = true
+
+[[files]]
 file = "config/fabric/indigo-renderer.properties"
 hash = "ce03783b43ed6d92b7546de077d7404ae2c8b893db0e15bbf5c886592f8056ce"
 
@@ -484,7 +489,7 @@ hash = "87fd65de24393d78939110ea4506e10ab028f81e3d2db6c73101a3669b7ad543"
 
 [[files]]
 file = "config/modpack-update-checker/config.json"
-hash = "cfe1575214c22f5651960163c57be7a0d6cf5315b880ddebd995da1f38d1822f"
+hash = "64b3ef0b900b22303cbb3076f52bfe75c47c2293da3f2d39499cd2d37ce385ac"
 
 [[files]]
 file = "config/monolib-common.toml"
@@ -1215,6 +1220,16 @@ hash = "64b486e16ccc051f897e7cc16ce33c45b3f7d45c3622544f15c54bb354efea76"
 metafile = true
 
 [[files]]
+file = "mods/exposure-polaroid.pw.toml"
+hash = "e51650b02716c765a0e8d45d3d43aa680275a860d58b344f4f430a459693a6f9"
+metafile = true
+
+[[files]]
+file = "mods/exposure.pw.toml"
+hash = "723bc6c24ec0650c914d48584b842b3e05b3466140e0ebdee4effa212f075ab3"
+metafile = true
+
+[[files]]
 file = "mods/extra-mod-integrations.pw.toml"
 hash = "ff75f6d9c9341c8608f5bbf0df726522d2dd9893e330910ffd71baf55f479973"
 metafile = true
@@ -1744,7 +1759,7 @@ hash = "7486b4d01f505c6b5bf7b27a620b8f351ffca614ceac4050d12b78637c7ec876"
 metafile = true
 
 [[files]]
-file = "mods/villagertradingplus-fabric-mc1-20-1-1-1-1.pw.toml"
+file = "mods/villagerstradingplus.pw.toml"
 hash = "6721c8ceb9ab5c5a1d7937704dab88f539e3d7a796d1b05bf3c0d598d7a677c8"
 metafile = true
 

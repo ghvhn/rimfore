@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "1.0.3",
+  "latestVersion": "1.0.4",
   "versions": [
     {
       "id": "1.0.1",
@@ -26,6 +26,16 @@
       "id": "1.0.3",
       "updateType": "MINOR",
       "releasedAt": 1797005907072,
+      "promotions": {
+        "downloads": {
+          "generic": "https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Full_Worldgen.mrpack"
+        }
+      }
+    },
+    {
+      "id": "1.0.4",
+      "updateType": "MINOR",
+      "releasedAt": 1797006703583,
       "promotions": {
         "downloads": {
           "generic": "https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Full_Worldgen.mrpack"

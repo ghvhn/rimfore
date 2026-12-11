@@ -1,0 +1,4 @@
+[capture]
+	# Force Direct Capture so Iris shaders, Distant Horizons LODs, and Immersive Portals render accurately in photos.
+	force_direct_capture = true
+	force_direct_capture_default_mods = ["veil", "pmweather", "imm_ptl_core", "distanthorizons", "iris"]
