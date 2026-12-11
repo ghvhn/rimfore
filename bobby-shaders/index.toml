@@ -398,7 +398,7 @@ hash = "1d31c4046f7cc37f66cf08c2760fe923ffc7b16001e747b521bd518e5add42fc"
 
 [[files]]
 file = "config/immersive_portals.json"
-hash = "bd1e2ffa9a09992cb100f5099757241eceb08f2b0b37437f2d13efd14bd2a49d"
+hash = "6ce0bf22fb7cff9730ffa14ef035d67496e06d0102b9dce5f87ed54a075c5f26"
 
 [[files]]
 file = "config/indium-renderer.properties"
@@ -483,7 +483,7 @@ hash = "87fd65de24393d78939110ea4506e10ab028f81e3d2db6c73101a3669b7ad543"
 
 [[files]]
 file = "config/modpack-update-checker/config.json"
-hash = "d52e02d286b2479a02d5bcac943db196796839d8a6e6ac9b488b31cb70e2a479"
+hash = "a034843ffd477180b37b0f462a0ac32d00bb2a6108f68a6b1b4a6f3fb9e5f99b"
 
 [[files]]
 file = "config/monolib-common.toml"

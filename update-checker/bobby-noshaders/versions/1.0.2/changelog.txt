@@ -1,0 +1,7 @@
+# Rimfore (Bobby - No Shaders) — v1.0.2
+
+A newer Rimfore build is available on GitHub.
+
+## How to update
+- **Automatic updates (Packwiz + PrismLauncher):** Just relaunch your instance and mods/configs sync automatically.
+- **Manual `.mrpack` update:** Click **Download** below to grab the latest `Rimfore_Bobby_NoShaders.mrpack`, or see [github.com/ghvhn/rimfore](https://github.com/ghvhn/rimfore) to enable automatic updates.
