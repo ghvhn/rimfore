@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 9,
+  "currentVersion": "1.0.1",
+  "modpackName": "Rimfore (Bobby - No Shaders)",
+  "modpackAuthor": "ghvhn",
+  "modpackReleaseType": "stable",
+  "updateCheckerId": "https://raw.githubusercontent.com/ghvhn/rimfore/main/update-checker/bobby-noshaders/",
+  "advanced": {
+    "bccEnabled": false,
+    "expandButton": false,
+    "updateCheckerType": 2,
+    "modpackMods": []
+  }
+}
