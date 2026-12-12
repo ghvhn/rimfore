@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "1.0.9",
+  "latestVersion": "1.0.10",
   "versions": [
     {
       "id": "1.0.1",
@@ -86,6 +86,16 @@
       "id": "1.0.9",
       "updateType": "MINOR",
       "releasedAt": 1797022331772,
+      "promotions": {
+        "downloads": {
+          "generic": "https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Bobby_NoShaders.mrpack"
+        }
+      }
+    },
+    {
+      "id": "1.0.10",
+      "updateType": "MINOR",
+      "releasedAt": 1797036173286,
       "promotions": {
         "downloads": {
           "generic": "https://raw.githubusercontent.com/ghvhn/rimfore/main/mrpacks/Rimfore_Bobby_NoShaders.mrpack"
