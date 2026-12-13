@@ -550,7 +550,7 @@ hash = "87fd65de24393d78939110ea4506e10ab028f81e3d2db6c73101a3669b7ad543"
 
 [[files]]
 file = "config/modpack-update-checker/config.json"
-hash = "3e953b5f9329ee0e0c8babf793aa39202f162445ae1b7daa31574ac47705c865"
+hash = "8b3559437268e899361dacffbb9dbe212b11f6b3ca811f374d45747f1ea3451f"
 
 [[files]]
 file = "config/monolib-common.toml"
@@ -1457,6 +1457,11 @@ metafile = true
 [[files]]
 file = "mods/inline.pw.toml"
 hash = "77705ea58913cad0baa1964f8ba1a37b2fdf640b955a70f4bc1ad985cdd14a5f"
+metafile = true
+
+[[files]]
+file = "mods/intel-driver-fix.pw.toml"
+hash = "79fa7bbe5b5ce367eab0c465896c78c52ca9ebab2ae1cf14530f2ddf78679aa5"
 metafile = true
 
 [[files]]

@@ -31,6 +31,12 @@ Works natively in **[PrismLauncher](https://prismlauncher.org/)**, **Modrinth Ap
 
 ---
 
+## Intel graphics startup crash
+
+If Rimfore crashes while starting on Intel graphics, select **Intel Driver Fix (Twilight Forest)** in the Packwiz optional mods window. For a fresh PrismLauncher import, look for `intel-driver-fix-twilightforest-aurora-1.0.0.jar` in the optional files list. Leave it unchecked if the game starts normally.
+
+The [fix](client-fixes/) applies to all four tiers, including Bobby No Shaders. Twilight Forest loads its own aurora shader even when shader packs are off. The fix runs only on the client and leaves the installed graphics driver unchanged.
+
 ## Tier Comparison
 
 | Tier | Best For | Distance & Shaders | Recommended RAM | Optional Client Mods |

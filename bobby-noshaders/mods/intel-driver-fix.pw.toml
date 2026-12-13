@@ -1,0 +1,13 @@
+name = "Intel Driver Fix (Twilight Forest)"
+filename = "intel-driver-fix-twilightforest-aurora-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghvhn/rimfore/main/client-fixes/intel-driver-fix-twilightforest-aurora-1.0.0.jar"
+hash-format = "sha512"
+hash = "5c901ff15a6a8e84a657f9a0b6f389efc937a32c2b442d90f043339b8033f639d91b3b91475b138791b119b50a50b47a2c29f8ce5b84050a2f65a14dd60cb3d4"
+
+[option]
+optional = true
+default = false
+description = "Enable if Minecraft crashes at startup on Intel graphics. Patches the Twilight Forest aurora shader, even with shader packs off."
