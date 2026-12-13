@@ -1,0 +1,8 @@
+# Rimfore (Singleplayer & Server - Full Worldgen) - v1.0.17
+
+Dropped items, held blocks, chests and other models no longer look inside out in mirrors. This happened with shaders on or off.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Full_Worldgen.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).

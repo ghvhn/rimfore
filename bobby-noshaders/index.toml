@@ -476,7 +476,7 @@ hash = "87fd65de24393d78939110ea4506e10ab028f81e3d2db6c73101a3669b7ad543"
 
 [[files]]
 file = "config/modpack-update-checker/config.json"
-hash = "70858cb71a887ff36b905d6715d1bf47b4a0722f57a9cb049a618bef789f145b"
+hash = "c6962f33d52d37644e451111c87e0e41dcc50be856f0e6e4762be52e8a3e5028"
 
 [[files]]
 file = "config/monolib-common.toml"
@@ -1638,7 +1638,7 @@ metafile = true
 
 [[files]]
 file = "mods/rimware-1.0.0.jar"
-hash = "5ed2c002fb804ce4c1ce2efd21fc32876dfb75bb15936e2dc1b9704b8a2448cf"
+hash = "bb465330f9751ccfd183746835eb529875de775f79a63c71b258ddc5179ca5e3"
 
 [[files]]
 file = "mods/rogues-and-warriors.pw.toml"
