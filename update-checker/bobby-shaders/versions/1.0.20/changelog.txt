@@ -1,0 +1,10 @@
+# Rimfore (Bobby + Lite Shaders) - v1.0.20
+
+With MakeUp Ultra Fast, a mirror in view no longer causes ghost shapes on the ground or a darker picture.
+
+Lava and other fluids no longer flicker over the sides of Hephaestus tanks with MakeUp Ultra Fast and its antialiasing on.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_Shaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).

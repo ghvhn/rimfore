@@ -1,0 +1,8 @@
+# Rimfore (Singleplayer & Server - Full Worldgen) - v1.0.18
+
+Lava and other fluids no longer flicker over the sides of Hephaestus tanks with MakeUp Ultra Fast and its antialiasing on.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Full_Worldgen.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).
