@@ -1,0 +1,8 @@
+# Rimfore (Full + Distant Horizons) - v1.0.18
+
+With shaders on, a mirror no longer covers everything in front of it when you stand on it or right beside it and turn the camera. This bug came with the previous update.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Full_DH.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).

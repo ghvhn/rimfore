@@ -1,0 +1,8 @@
+# Rimfore (Bobby - No Shaders) - v1.0.18
+
+This update fixes a mirror bug that only happens with shaders on. This pack has no shaders, so nothing changes here.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_NoShaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).
