@@ -1,0 +1,8 @@
+name = "Rimfore Rune Altar Recipes"
+filename = "rimfore-runes-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghvhn/rimfore/main/client-fixes/rimfore-runes-1.0.0.jar"
+hash-format = "sha512"
+hash = "85d49fa21bff8284fb28ea6806c14e8bf393f1e5ec4b49d029f0c8e7e07f4930d1888f0d1da17ecfe7df792420392c78830010b453e218ba591b9e29e5d088aa"

@@ -476,7 +476,7 @@ hash = "87fd65de24393d78939110ea4506e10ab028f81e3d2db6c73101a3669b7ad543"
 
 [[files]]
 file = "config/modpack-update-checker/config.json"
-hash = "8bbbdc73735a1772057b651eb9854decf446e6a507c96c9870d00338fd1ca030"
+hash = "8aa2e78aefc3f25c14c97ba9c0c4a2f6bc918de831e250c8fbd887a00b418273"
 
 [[files]]
 file = "config/monolib-common.toml"
@@ -1629,6 +1629,11 @@ metafile = true
 [[files]]
 file = "mods/rimfore-chipped.pw.toml"
 hash = "2f0d6fed265f52f5429a0636dd0298b041dc112951b26bdff525771e4bffab00"
+metafile = true
+
+[[files]]
+file = "mods/rimfore-runes.pw.toml"
+hash = "8e4acb2e660b9b1f2e6b7feab153e916e33a9e8fe921c5625d222857cf91dee4"
 metafile = true
 
 [[files]]

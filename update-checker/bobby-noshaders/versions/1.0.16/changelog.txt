@@ -1,0 +1,8 @@
+# Rimfore (Bobby - No Shaders) - v1.0.16
+
+EMI now shows the Rune Crafting Altar's recipes. Press **U** on the altar to browse them or click a rune to see its ingredients and output count. This client update uses the recipes supplied by the server.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_NoShaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).

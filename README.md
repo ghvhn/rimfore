@@ -35,6 +35,10 @@ Works natively in **[PrismLauncher](https://prismlauncher.org/)**, **Modrinth Ap
 
 All four tiers show recipes for Chipped's seven workbenches. Hover over a decorative block and press **R** to find its recipe. Press **U** on a plain block to see what you can make with it. For example, a dark oak door has 19 designs at the Carpenters Table. Pick one of the inputs shown on the left.
 
+## Rune Crafting Altar recipes in EMI
+
+Click a rune in EMI to see its recipes, including how many the altar makes. Press **U** over the Rune Crafting Altar to browse all of its recipes, or over an ingredient to see what it can make. For example, cobblestone and coal make 8 Fire Runes at the altar. The plugin reads recipes from the current world or server and runs entirely on the client.
+
 ## Intel graphics startup crash
 
 If Rimfore crashes while starting on Intel graphics, select **Intel Driver Fix (Twilight Forest)** in the Packwiz optional mods window. For a fresh PrismLauncher import, look for `intel-driver-fix-twilightforest-aurora-1.0.0.jar` in the optional files list. Leave it unchecked if the game starts normally.
