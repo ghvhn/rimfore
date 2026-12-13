@@ -31,6 +31,10 @@ Works natively in **[PrismLauncher](https://prismlauncher.org/)**, **Modrinth Ap
 
 ---
 
+## Chipped recipes in EMI
+
+All four tiers show recipes for Chipped's seven workbenches. Hover over a decorative block and press **R** to find its recipe. Press **U** on a plain block to see what you can make with it. For example, a dark oak door has 19 designs at the Carpenters Table. Pick one of the inputs shown on the left.
+
 ## Intel graphics startup crash
 
 If Rimfore crashes while starting on Intel graphics, select **Intel Driver Fix (Twilight Forest)** in the Packwiz optional mods window. For a fresh PrismLauncher import, look for `intel-driver-fix-twilightforest-aurora-1.0.0.jar` in the optional files list. Leave it unchecked if the game starts normally.

@@ -490,7 +490,7 @@ hash = "87fd65de24393d78939110ea4506e10ab028f81e3d2db6c73101a3669b7ad543"
 
 [[files]]
 file = "config/modpack-update-checker/config.json"
-hash = "fa9f808487e0acf684d19138f1e87cad35cc81d611da51ff2d3ed1a5c8410ba4"
+hash = "9f542de6573fd06154022da20bbcf0a67cf36ae90c3180b0a077e96774ef4710"
 
 [[files]]
 file = "config/monolib-common.toml"
@@ -1637,6 +1637,11 @@ metafile = true
 [[files]]
 file = "mods/ribbits.pw.toml"
 hash = "ecb1a01ea5e3a971a18633d357c6f165cc05e77ebfd5dfa4f911c3452e0189a3"
+metafile = true
+
+[[files]]
+file = "mods/rimfore-chipped.pw.toml"
+hash = "2f0d6fed265f52f5429a0636dd0298b041dc112951b26bdff525771e4bffab00"
 metafile = true
 
 [[files]]

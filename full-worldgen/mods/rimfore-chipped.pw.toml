@@ -1,0 +1,8 @@
+name = "Rimfore Chipped Recipes"
+filename = "rimfore-chipped-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/ghvhn/rimfore/main/client-fixes/rimfore-chipped-1.0.0.jar"
+hash-format = "sha512"
+hash = "03892925b571161e00086a4bf2ecb159fb417934941935ed58fe546436cbebce0d5c23b5bf916819be0b7e41cd8f303c1318f585aeb772d2ab21c131af33c22b"

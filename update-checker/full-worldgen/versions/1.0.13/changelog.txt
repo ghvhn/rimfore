@@ -1,0 +1,7 @@
+# Rimfore (Singleplayer & Server - Full Worldgen) - v1.0.13
+
+EMI now shows recipes for all seven Chipped workbenches. Press **R** on a decorative block to see its recipe or **U** on a plain block to browse variants.
+
+## How to update
+- **Automatic updates (Packwiz + PrismLauncher):** Just relaunch your instance and mods/configs sync automatically.
+- **Manual `.mrpack` update:** Click **Download** below to grab the latest `Rimfore_Full_Worldgen.mrpack`, or see [github.com/ghvhn/rimfore](https://github.com/ghvhn/rimfore) to enable automatic updates.
