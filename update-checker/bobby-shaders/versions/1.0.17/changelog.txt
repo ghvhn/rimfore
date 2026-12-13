@@ -1,0 +1,10 @@
+# Rimfore (Bobby + Lite Shaders) - v1.0.17
+
+With shaders on, stained glass, ice, glass, glass panes and water now stay visible when they are in front of a mirror or portal. Before, the mirror was drawn over them.
+
+Zombie horses now keep their horse armour when a singleplayer world reloads. On the server this is already fixed.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_Shaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).
