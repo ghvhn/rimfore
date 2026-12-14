@@ -1,0 +1,8 @@
+# Rimfore (Bobby + Lite Shaders) - v1.0.21
+
+Mana in Botania mana pools (and pool minecarts) is visible again with shaders on. Full pools used to look empty.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_Shaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).

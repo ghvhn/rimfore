@@ -1,0 +1,8 @@
+# Rimfore (Bobby - No Shaders) - v1.0.21
+
+Nothing changes in this pack. This keeps it on the same Rimware as the packs with shaders, where it makes the mana in Botania mana pools visible again.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_NoShaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).
