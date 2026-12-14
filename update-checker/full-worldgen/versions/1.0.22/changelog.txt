@@ -1,0 +1,12 @@
+# Rimfore (Singleplayer & Server - Full Worldgen) - v1.0.22
+
+The game no longer crashes while starting on Java 17.
+
+The ships from Dungeons Arise: Seven Seas now appear in the oceans. In worlds you already have, they only appear in areas that have not been generated yet.
+
+Both were caused by a version of that mod made for newer Minecraft versions. It is now 1.0.2, made for 1.20.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Full_Worldgen.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).

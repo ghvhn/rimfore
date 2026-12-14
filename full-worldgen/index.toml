@@ -550,7 +550,7 @@ hash = "87fd65de24393d78939110ea4506e10ab028f81e3d2db6c73101a3669b7ad543"
 
 [[files]]
 file = "config/modpack-update-checker/config.json"
-hash = "de1c4265b4fd3b5ab51ec6d0be17b13cc84d21772e4b22113000113f642c0009"
+hash = "6dfd8195e2e8670420aff0322716f9c46715f83da7bc81c1e313e2984f50900a"
 
 [[files]]
 file = "config/monolib-common.toml"
@@ -1895,7 +1895,7 @@ metafile = true
 
 [[files]]
 file = "mods/when-dungeons-arise-seven-seas.pw.toml"
-hash = "9e7cdee9170c58f3b1b80297010c2414feafb634a1de9be4b1265d0229a0caeb"
+hash = "3bd556d485d3d4256f801c074b804c53606e92bb434c252a1c892d470cf91303"
 metafile = true
 
 [[files]]
