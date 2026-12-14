@@ -91,7 +91,11 @@ Create a new PrismLauncher instance for **Minecraft 1.20.1** with **Fabric Loade
 
 The `full-worldgen` tier includes all server-side worldgen mods plus `C2ME` (pre-configured for Immersive Portals) and `Chunky` marked `side = "server"`, while automatically skipping client-only rendering/shader mods:
 
-1. Set up a **Fabric 0.19.5** server for **Minecraft 1.20.1** (**Java 17**).
+1. Set up a **Fabric 0.19.5** server for **Minecraft 1.20.1** (**Java 17**). In your server folder, download the Fabric server launcher:
+   ```text
+   curl -OJ https://meta.fabricmc.net/v2/versions/loader/1.20.1/0.19.5/1.1.2/server/jar
+   ```
+   In Windows PowerShell, type `curl.exe` instead of `curl`.
 2. Download [`packwiz-installer-bootstrap.jar`](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar) into your server folder and run:
    ```text
    java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/ghvhn/rimfore/main/full-worldgen/pack.toml
