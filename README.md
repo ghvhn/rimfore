@@ -91,7 +91,7 @@ Create a new PrismLauncher instance for **Minecraft 1.20.1** with **Fabric Loade
 
 The `full-worldgen` tier includes all server-side worldgen mods plus `C2ME` (pre-configured for Immersive Portals) and `Chunky` marked `side = "server"`, while automatically skipping client-only rendering/shader mods:
 
-1. Set up a **Fabric 0.19.5** server for **Minecraft 1.20.1** (**Java 17**). In your server folder, download the Fabric server launcher:
+1. Set up a **Fabric 0.19.5** server for **Minecraft 1.20.1** (**Java 21** — the server mods crash on Java 17). In your server folder, download the Fabric server launcher:
    ```text
    curl -OJ https://meta.fabricmc.net/v2/versions/loader/1.20.1/0.19.5/1.1.2/server/jar
    ```
@@ -100,4 +100,9 @@ The `full-worldgen` tier includes all server-side worldgen mods plus `C2ME` (pre
    ```text
    java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/ghvhn/rimfore/main/full-worldgen/pack.toml
    ```
-3. Start the server (re-run step 2 anytime to sync updates).
+3. Start the server:
+   ```text
+   java -Xmx8G -jar fabric-server-mc.1.20.1-loader.0.19.5-launcher.1.1.2.jar nogui
+   ```
+   The first start pauses at `EULA:`. Read [Minecraft's EULA](https://account.mojang.com/documents/minecraft_eula). If you accept it, type `true` and press Enter. It only asks once.
+4. To update later, stop the server, run step 2 again, then start it.
