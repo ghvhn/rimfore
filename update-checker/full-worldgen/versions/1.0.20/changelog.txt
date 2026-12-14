@@ -1,0 +1,8 @@
+# Rimfore (Singleplayer & Server - Full Worldgen) - v1.0.20
+
+More Botania effects show up correctly with shaders on: the Gaia Guardian, its pixies and its head, the crystals of pylons, the luminizer, the runes of the terrestrial agglomeration plate and the mana enchanter, the starfield creator, the halo of the Flugel Tiara, the circles of the Key of the King's Law and the sparkles of magic missiles. With MakeUp Ultra Fast the Gaia Guardian used to be invisible.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Full_Worldgen.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).
