@@ -89,7 +89,7 @@
     "ignoredDeathTypes": [],
     "unlockable": true,
     "randomSpawn": {
-      "percentSpawnChance": 50,
+      "percentSpawnChance": 40,
       "spawnEntity": "bewitchment:ghost",
       "spawnNbt": "{CustomName:\u0027{\"text\":\"${owner.name}\"}\u0027,CustomNameVisible:1b}"
     },

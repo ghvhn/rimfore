@@ -1,0 +1,8 @@
+# Rimfore (Full + Distant Horizons) - v1.0.23
+
+Ghosts that rise from graves are no longer always orange: they come in all the usual ghost colours, and they wear the head of the player whose grave it was. Graves now release a ghost 40% of the time instead of 50%. On a server, the server needs this update too.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Full_DH.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).
