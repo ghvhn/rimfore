@@ -1,0 +1,8 @@
+# Rimfore (Full + Distant Horizons) - v1.0.25
+
+Supplementaries cages now take more small animals: Naturalist's and Spectrum's lizards, Naturalist's birds, hedgehogs, moles, rats, snakes, ducks and crabs, Wilder Nature's squirrels, hedgehogs, raccoons and owls, Spawn's hamsters and snails, and the Aether's aerbunnies. Tameable ones (lizards are tamed with spider eyes) still have to be your pet first. On a server, the server needs this update too.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Full_DH.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).
