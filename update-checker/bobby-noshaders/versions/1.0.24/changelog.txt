@@ -1,0 +1,8 @@
+# Rimfore (Bobby - No Shaders) - v1.0.24
+
+Simply Swords' Prometheum weapons now really have Regrowth, like Mythic Metals' own Prometheum tools: while in your inventory they slowly repair themselves (about one durability every ten seconds), and after repairing 1200 they become Overgrown (faster repair and extra attack damage). Before, the word was only in the tooltip. On a server, the server needs this update too.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_NoShaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).
