@@ -1,12 +1,12 @@
 name = "Rimfore (Singleplayer & Server - Full Worldgen)"
 author = "ghvhn"
-version = "1.0.25"
+version = "1.0.26"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "17ab980c32beeda8e1c43f593b12304b7376d20bb92862e176b7f76597d471a1"
+hash = "cc6713b9526ee9b4bdc56e7b4bc31448031b63e0009db43e88f268ca45d6f07c"
 
 [versions]
 fabric = "0.19.5"

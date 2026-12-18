@@ -1,0 +1,8 @@
+# Rimfore (Bobby + Lite Shaders) - v1.0.27
+
+Improved double-door placement for all doors (vanilla, Chipped, and modded): placing a second door next to an inward-hinged door now automatically flips the first door's hinge so double doors always open in the middle, even without flanking corner walls or when mixing door variants.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_Shaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).
