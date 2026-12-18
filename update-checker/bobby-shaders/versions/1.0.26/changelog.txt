@@ -1,0 +1,8 @@
+# Rimfore (Bobby + Lite Shaders) - v1.0.26
+
+Fixed a client crash when walking inside horizontal Immersive Portals with shaders/Distant Horizons enabled (caused by a null view description passed to `List.copyOf` in ImmersivePortalsDHCompat).
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_Shaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).
