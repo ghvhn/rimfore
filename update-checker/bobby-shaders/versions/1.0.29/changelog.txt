@@ -1,0 +1,8 @@
+# Rimfore (Bobby + Lite Shaders) - v1.0.29
+
+Combat rolls now make you invulnerable for a short moment at the start of the roll (4 ticks, a fifth of a second), so a well-timed roll dodges a hit. The rest of the roll leaves you open as before.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_Shaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).

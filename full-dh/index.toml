@@ -144,7 +144,7 @@ hash = "174f9be686eeb112482c3b5f2cc58d1f6060357cf75f1abd730c5f80f3ae9e84"
 
 [[files]]
 file = "config/combatroll/server.json5"
-hash = "6c3ec2b2926b78c73dddf0cfedaf483efb7c3fe8a093f557e560ab280a0683f4"
+hash = "cf857b805ef335e268f45ef436c57df0aaed4b86a0a9fc116515ab43cf157840"
 
 [[files]]
 file = "config/comforts-server.toml"
@@ -490,7 +490,7 @@ hash = "87fd65de24393d78939110ea4506e10ab028f81e3d2db6c73101a3669b7ad543"
 
 [[files]]
 file = "config/modpack-update-checker/config.json"
-hash = "611e9b47e752fd75b3cd1d257f2ad5caa4130e93df32ee797c3d018280c6d16a"
+hash = "e3cdcdf2fde9bb627d31cf32d95dfd0f300d9a0687fa0aec45ca5e7fdfe99541"
 
 [[files]]
 file = "config/monolib-common.toml"
