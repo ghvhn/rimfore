@@ -1,0 +1,8 @@
+# Rimfore (Singleplayer & Server - Full Worldgen) - v1.0.29
+
+Moving enchantments from an item to a book at the grindstone has a new price, based on what an anvil charges for the same enchantments: 5 + 0.65 x (anvil cost)^0.88 levels. A fully enchanted armour piece costs about 9 to 14 levels and a very loaded one about 19. Curses now move to the book too, and count towards the price. The item is still used up. On a server, the server needs this update too.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Full_Worldgen.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).

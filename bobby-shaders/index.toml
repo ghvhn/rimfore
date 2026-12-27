@@ -352,7 +352,7 @@ hash = "d3c4b80ecc098946480ef5186657c671520a2d0592d30ad4b49a4ec2ae40aada"
 
 [[files]]
 file = "config/grindenchantments.json"
-hash = "dd3c0c67661ede3f2c1692db21c7fe89990714eaa00e7f7e746ae3a2ffa46050"
+hash = "c4a34c4f4a68822ff52751b4a71a43ea6a7701dd6d0ef52ca2a7acd284f6f118"
 
 [[files]]
 file = "config/herbalbrews.json"
@@ -489,7 +489,7 @@ hash = "87fd65de24393d78939110ea4506e10ab028f81e3d2db6c73101a3669b7ad543"
 
 [[files]]
 file = "config/modpack-update-checker/config.json"
-hash = "717bc2e5fcb7d7bd91b20810abc3a0ee23dcdd55142a55db3f321a3e6909522e"
+hash = "b9a56e089b02f543d47ff00e11fda6edd22958a3e521d801529a838b05a425d9"
 
 [[files]]
 file = "config/monolib-common.toml"
@@ -1656,7 +1656,7 @@ metafile = true
 
 [[files]]
 file = "mods/rimware-1.0.0.jar"
-hash = "b46d11de78ffd3a7d2600c1c99d8005dbb99244cdaa7f885a96a0fbb8afb5136"
+hash = "8b0b5c07629094d43a45bd70ebc606d107d122568ef13fc5be0ec963e0394db4"
 
 [[files]]
 file = "mods/rogues-and-warriors.pw.toml"

@@ -1,5 +1,5 @@
 {
-  "allow_removing_curses": false,
+  "allow_removing_curses": true,
   "dedicated_server_options": {
     "alternative_cost_display_enabled": false
   },
@@ -10,12 +10,10 @@
     "enabled": true,
     "consume_enchanted_item": true,
     "cost_function": {
-      "function": {
-        "type": "grindenchantments:count_min_power"
-      },
-      "factor": 0.3,
-      "offset": 8.0,
-      "type": "grindenchantments:transform"
+      "type": "rimware:anvil_cost_curve",
+      "base": 5.0,
+      "multiplier": 0.65,
+      "power": 0.88
     }
   },
   "move_enchantments": {
