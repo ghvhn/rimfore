@@ -1,0 +1,8 @@
+# Rimfore (Bobby + Lite Shaders) - v1.0.31
+
+Enchanting tables no longer offer spell enchantments such as Spell Infinity, Energize and Sunfire on gear that cannot use them, like plain gold armour. Majrusz's Library was skipping the check that removes them. Normal enchantments come up more often as a result: Protection IV on gold armour at level 30 goes from about 19% to 28%. Wands, staves, robes and other magic gear still get their spell enchantments, and books can still get anything. In multiplayer only the server needs this update.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_Shaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).

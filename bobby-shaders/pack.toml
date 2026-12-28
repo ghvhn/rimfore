@@ -1,12 +1,12 @@
 name = "Rimfore (Bobby + Lite Shaders)"
 author = "ghvhn"
-version = "1.0.30"
+version = "1.0.31"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "55a2b2ddc7e6dda674e9e4a8c668f69f2da6b85008dc3220221f62625430ac9f"
+hash = "0ec22fc626d560f50934ce57f5e58f6ba93dc168d6b3d14c91551a4675922375"
 
 [versions]
 fabric = "0.19.5"

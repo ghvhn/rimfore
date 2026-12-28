@@ -1,12 +1,12 @@
 name = "Rimfore (Full + Distant Horizons)"
 author = "ghvhn"
-version = "1.0.30"
+version = "1.0.31"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "c7f852999644d5c9b1ea4510db7b7117966e7caba77eee5b66f9ff42c58e2719"
+hash = "7b60a7c40c0986cf88178a61c108b01ed715c8afc0e07126611fd355a39a4c50"
 
 [versions]
 fabric = "0.19.5"
