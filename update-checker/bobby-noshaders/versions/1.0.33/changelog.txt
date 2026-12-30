@@ -1,0 +1,16 @@
+# Rimfore (Bobby - No Shaders) - v1.0.33
+
+**Hephaestus weapons now use Better Combat**
+
+- Swords, cleavers and scythes swing wide and hit groups. The more mobs you hit at once, the less damage each one takes, like the pack's other weapons.
+- Hephaestus's Sweeping Edge raises group damage again, up to full damage on every mob at level 3. You can now put it on scythes too.
+- Broad axes, sledge hammers and vein hammers get an overhead chop meant for one target.
+- Hand axes and daggers swing quickly. Daggers have a short reach.
+- You can fight with a sword, hand axe or dagger in each hand. Cleavers, scythes, broad axes and hammers are too heavy for that, but a shield, torch or totem in your other hand still works.
+- Expanded now gives swords, cleavers and scythes half a block of extra reach per level in combat.
+- Damage against a single mob is the same as before. Pickaxes and other mining tools haven't changed.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_NoShaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).
