@@ -126,7 +126,7 @@ globalExecutorParallelism = "default"
 	# 
 	asyncScheduling = true
 	# (Default: true) Whether to enable this feature
-	enabled = true
+	enabled = false
 [vanillaWorldGenOptimizations]
 	# (Default: true) Whether to enable aquifer optimizations to accelerate overworld worldgen
 	# (may cause incompatibility with other mods)

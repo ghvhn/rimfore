@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bewitchment:stripped_cypress_wood",
+      "required": false
+    },
+    {
+      "id": "bewitchment:stripped_dragons_blood_wood",
+      "required": false
+    },
+    {
+      "id": "bewitchment:stripped_elder_wood",
+      "required": false
+    },
+    {
+      "id": "bewitchment:stripped_juniper_wood",
+      "required": false
+    },
+    {
+      "id": "aether:stripped_skyroot_wood",
+      "required": false
+    },
+    {
+      "id": "croptopia:stripped_cinnamon_wood",
+      "required": false
+    },
+    {
+      "id": "hexcasting:stripped_edified_wood",
+      "required": false
+    },
+    {
+      "id": "spawn:stripped_rotten_wood",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:stripped_driftwood_wood",
+      "required": false
+    },
+    {
+      "id": "spectrum:stripped_weeping_gala_wood",
+      "required": false
+    }
+  ]
+}

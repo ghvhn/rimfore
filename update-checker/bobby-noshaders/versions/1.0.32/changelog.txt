@@ -1,0 +1,23 @@
+# Rimfore (Bobby - No Shaders) - v1.0.32
+
+**Weapons and magic**
+
+- Simply Swords' unique weapons and Hephaestus swords, cleavers and daggers now cast your spells on right-click like other swords. Hold left Alt and right-click to use the weapon's own ability instead.
+- Hephaestus's Soulbound modifier works: the tool or armour piece stays with you when you die instead of going into your grave.
+
+**Crashes and connection problems**
+
+- Hovering over a Simply Swords item no longer loads a huge picture that crashed the game on Intel graphics.
+- The first join after starting the game no longer gets kicked on slower PCs.
+- The Twilight Forest no longer crashes or freezes a world while it makes new land.
+
+**Recipes and maps**
+
+- Hephaestus Plus metal blocks that had no casting or melting recipe have one now.
+- Tavern maps for the Illager Hideout and Witch Villa lead to the right place.
+- Stripped logs from Bewitchment, Aether, Croptopia, Hex Casting, Spectrum and others now work for Create casings.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_NoShaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).

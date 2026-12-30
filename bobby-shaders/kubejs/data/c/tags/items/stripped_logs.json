@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bewitchment:stripped_cypress_log",
+      "required": false
+    },
+    {
+      "id": "bewitchment:stripped_dragons_blood_log",
+      "required": false
+    },
+    {
+      "id": "bewitchment:stripped_elder_log",
+      "required": false
+    },
+    {
+      "id": "bewitchment:stripped_juniper_log",
+      "required": false
+    },
+    {
+      "id": "aether:stripped_skyroot_log",
+      "required": false
+    },
+    {
+      "id": "croptopia:stripped_cinnamon_log",
+      "required": false
+    },
+    {
+      "id": "hexcasting:stripped_edified_log",
+      "required": false
+    },
+    {
+      "id": "spawn:stripped_rotten_log",
+      "required": false
+    },
+    {
+      "id": "spectrum:stripped_gala_log",
+      "required": false
+    },
+    {
+      "id": "spectrum:stripped_weeping_gala_log",
+      "required": false
+    }
+  ]
+}

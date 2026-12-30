@@ -489,7 +489,7 @@ hash = "87fd65de24393d78939110ea4506e10ab028f81e3d2db6c73101a3669b7ad543"
 
 [[files]]
 file = "config/modpack-update-checker/config.json"
-hash = "09c0a62852686ff9f2033c7bb715755da33d35f9c0a1c87373fc33b87b8c3ac3"
+hash = "5678ebd93a4a53762d1fd68a719059b81ef6ff41c98c557e933def972d4c740b"
 
 [[files]]
 file = "config/monolib-common.toml"
@@ -983,6 +983,110 @@ hash = "d05a4ba9d55a3f38a0461e6f70f03261e44dfc8adcedc86e609836c4f7cb3927"
 [[files]]
 file = "icon.png"
 hash = "aba93480387ce59f4f8ec4157ec0c07b3c8243088df535bc9cdd61acd8e869a2"
+
+[[files]]
+file = "kubejs/data/c/tags/items/stripped_logs.json"
+hash = "009ee52b74d5f6f6dc10c582dde8f46b78553d98dbd222382937202cdf9d7719"
+
+[[files]]
+file = "kubejs/data/c/tags/items/stripped_wood.json"
+hash = "5eb3051f060266c9e3c95ba568a28983ec79dbb18fbf767b681504dc433a314e"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/adamantite/block_casting.json"
+hash = "31177c00d90a876c36a737d29f2bc6e0a6295c395fb8d79facbd8a19dc22881e"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/aquarium/block_casting.json"
+hash = "3bd88ff3ad9e69ad08cd6f43c6bff3a1156412d6ee5e2d0ba9f1650be9f84e03"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/banglum/block_casting.json"
+hash = "b8563a46c5ffdf03d8ba952ded32b0e4fbee5bcdc8205f0d6fca9067d415a423"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/carmot/block_casting.json"
+hash = "212f2ea09a6fd2b3acfaadc67bf1ccac27588b3315228039e7ae8715ce893867"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/celestium/block_casting.json"
+hash = "9e0f225f21d398bd6d10049c634c920373ccf9f6f6c6e959c1292494bfd9ec4b"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/durasteel/block_melting.json"
+hash = "489e4bbe29ddca68e44c8940b24b88b6c5047476c942eace3e632da52e234045"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/elementium/block_melting.json"
+hash = "96f0bcc8dc5defc8e2181469ba6ef7d878d077410440ba7c14133fc155717ca8"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/hallowed/block_casting.json"
+hash = "8315cd6c8599add134576ba0719e2825898f3c9b895dd1f929fc98054bfb45a9"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/kyber/block_melting.json"
+hash = "20b799deaf2ddedc7de0fa40b52af40653171b9f6a47dc9faa12b47666d5197b"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/manasteel/block_casting.json"
+hash = "887e383b4a3d7518b02ed69a41fcb1d0f36d96279bdf3bdda5414655898f2db7"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/manganese/block_melting.json"
+hash = "479b069f53e4edb957834e8a6d9e148e27188337e37f965f10977402a5d45008"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/metallurgium/block_casting.json"
+hash = "5c866b78e4da00fbd367a64d05fc8183bb1373df738f69117595dae89a064588"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/mythril/block_melting.json"
+hash = "5f99a044655dd69237ff0df32b140e78d9608d8d359f95104d8c36fd2473d075"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/orichalcum/block_casting.json"
+hash = "66ad8d2ddcef797fe8cd76ccdeb2c1c4734d01333b172ae16f7d147cdf4181aa"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/palladium/block_melting.json"
+hash = "81d0863466a6f7f2091942dc198202ce11e6499e9b600c88eea38cbf908c538c"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/prometheum/block_casting.json"
+hash = "50dffc2d20820e6aaff7ae445a322cc9d33e0b9233c74a2743ff142062376864"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/quadrillum/block_casting.json"
+hash = "24e1f8f2644da200d001919cbb84ae2a54daf2fd181aed5b45a84ac65bd1f8b1"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/runite/block_casting.json"
+hash = "1436915264b7f5db1c7f6a1a55aecb455af2da9e91f2f0e0de61c95c2b652ba1"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/star_platinum/block_melting.json"
+hash = "0ccb41d27ddffe2f653e6c17c3673763025fef428853d61f3c94a427a1da66b7"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/stormyx/block_casting.json"
+hash = "c38ba2cfc8b2248a752c0ba8e850df0a13467272a35fd7f5b15b5acd63be4bbb"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/terrasteel/block_melting.json"
+hash = "97ab209d48f991db2e1fe6b915be4a3f81b85cfd8d6df0f49c5ad9d63dc3b9cd"
+
+[[files]]
+file = "kubejs/data/hephaestusplus/recipes/tools/materials/metal/unobtainium/block_casting.json"
+hash = "76584779888c502c4bc9ede2e2d7d067177897855774ca0da790c9f1f39fbed6"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_tables/chests/tavern_quest/illager_hideout.json"
+hash = "3aa528e1591408a4ec62702c6d2ab7b50f3310ea4a76d12e66ab6d01b6bf6423"
+
+[[files]]
+file = "kubejs/data/nova_structures/loot_tables/chests/tavern_quest/witch_villa.json"
+hash = "2a0c0c716e3778bd830fbedc3efe7ad4a97f9fab99dfb31e996515fdb8ea1e29"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -1656,7 +1760,7 @@ metafile = true
 
 [[files]]
 file = "mods/rimware-1.0.0.jar"
-hash = "4f859f436bafe820d93c99aba3c477771f4f5e0bea1647301b075bbf318c9caa"
+hash = "40e3a585ac767b62d0c3b517dabd62798de90ced744dd84c3cc8b0fa60177a3d"
 
 [[files]]
 file = "mods/rogues-and-warriors.pw.toml"
