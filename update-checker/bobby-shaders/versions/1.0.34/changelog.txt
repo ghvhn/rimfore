@@ -1,0 +1,13 @@
+# Rimfore (Bobby + Lite Shaders) - v1.0.34
+
+**The umbrella goes on your back while you fight two-handed**
+
+- With a weapon that takes both hands, or is held like one, the umbrella is folded and slung across your back instead of pointing at the ground. That includes claymores, and Hephaestus cleavers, scythes, broad axes and hammers.
+- In first person it no longer covers your view with those weapons.
+- Blocking with it brings it back into your hand where the weapon allows that. With fully two-handed weapons such as claymores it still can't block or slow your fall.
+- Other players see it on your back too, once the server and their pack are updated.
+
+## How to update
+
+- Relaunch your Packwiz instance to sync the update.
+- For a manual update, download `Rimfore_Bobby_Shaders.mrpack` from the [Rimfore downloads](https://github.com/ghvhn/rimfore#quick-install-mrpack--recommended).
